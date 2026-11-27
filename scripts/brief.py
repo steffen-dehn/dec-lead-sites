@@ -38,6 +38,31 @@ MONATE = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August"
           "September", "Oktober", "November", "Dezember"]
 ZAHL = {3: "drei", 4: "vier"}
 
+# Textbausteine je Modus (lead.json "modus"). {n} = Anzahl der Felder als Wort.
+TEXTE = {
+    "analyse": {
+        "dec": "Dehn Consulting // DEC begleitet Organisationen in solchen Phasen. Wir haben uns deshalb angesehen, "
+               "was ihr öffentlich über euch zeigt, und daraus {n} Handlungsfelder abgeleitet:",
+        "seite": "Wie wir die Ausgangslage einschätzen und wie sie in sechs Monaten aussehen könnte, haben wir auf "
+                 "einer Seite für euch zusammengefasst:",
+        "link": "Eure Potenzial-Analyse",
+        "schluss": "Die Analyse beruht ausschließlich auf öffentlichen Informationen und ist bewusst eine "
+                   "Außenperspektive. In einem 30-minütigen Gespräch würden wir gern mit dir abgleichen, was davon "
+                   "zutrifft und wo ihr gerade steht. Einen unverbindlichen Termin kannst du direkt über die Seite buchen.",
+    },
+    "kooperation": {
+        "dec": "Dehn Consulting // DEC begleitet Organisationen in Strategie-, Führungs- und Teamprozessen, also mit "
+               "Führungskräften und Teams in der gesamten Organisation. Wir haben uns deshalb angesehen, was ihr "
+               "öffentlich über eure Arbeit zeigt, und daraus {n} Schnittstellen für eine Zusammenarbeit abgeleitet:",
+        "seite": "Was wir an diesen Stellen sehen und wie ein erster gemeinsamer Schritt aussehen könnte, haben wir "
+                 "auf einer Seite für euch zusammengefasst:",
+        "link": "Schnittstellen für eine Zusammenarbeit",
+        "schluss": "Die Seite beruht ausschließlich auf öffentlichen Informationen und ist bewusst eine "
+                   "Außenperspektive. In einem 30-minütigen Gespräch würden wir gern mit dir abgleichen, wo du selbst "
+                   "Anknüpfungspunkte siehst. Einen unverbindlichen Termin kannst du direkt über die Seite buchen.",
+    },
+}
+
 
 def b64(p: Path) -> str:
     return base64.b64encode(p.read_bytes()).decode()
@@ -74,7 +99,9 @@ ul {{ margin:0 0 4mm; padding-left:5mm }} li {{ margin:0 0 1mm }} li::marker {{ 
 """
 
 
-def render(slug: str, inp: dict, felder: list, datum: dt.date) -> str:
+def render(slug: str, inp: dict, felder: list, datum: dt.date, modus: str = "analyse") -> str:
+    t = TEXTE.get(modus, TEXTE["analyse"])
+    n = ZAHL.get(len(felder), str(len(felder)))
     url = f"https://www.dehn-consulting.com/analyse/{slug}"
     kurz = f"dehn-consulting.com/analyse/{slug}"
     adr = "<br>".join(inp["anschrift"])
@@ -88,11 +115,11 @@ def render(slug: str, inp: dict, felder: list, datum: dt.date) -> str:
 <div class="text">
 <p>Hallo {inp['vorname']},</p>
 <p>{inp['anlass']}</p>
-<p>Dehn Consulting // DEC begleitet Organisationen in solchen Phasen. Wir haben uns deshalb angesehen, was ihr öffentlich über euch zeigt, und daraus {ZAHL.get(len(felder), str(len(felder)))} Handlungsfelder abgeleitet:</p>
+<p>{t['dec'].format(n=n)}</p>
 <ul>{li}</ul>
-<p>Wie wir die Ausgangslage einschätzen und wie sie in sechs Monaten aussehen könnte, haben wir auf einer Seite für euch zusammengefasst:</p>
-<div class="link"><img src="data:image/png;base64,{qr_png(url)}"><span><b>Eure Potenzial-Analyse</b><a href="{url}">{kurz}</a></span></div>
-<p>Die Analyse beruht ausschließlich auf öffentlichen Informationen und ist bewusst eine Außenperspektive. In einem 30-minütigen Gespräch würden wir gern mit dir abgleichen, was davon zutrifft und wo ihr gerade steht. Einen unverbindlichen Termin kannst du direkt über die Seite buchen.</p>
+<p>{t['seite']}</p>
+<div class="link"><img src="data:image/png;base64,{qr_png(url)}"><span><b>{t['link']}</b><a href="{url}">{kurz}</a></span></div>
+<p>{t['schluss']}</p>
 <p>Beste Grüße</p>
 <p class="name">Steffen Dehn</p>
 </div>
@@ -120,7 +147,7 @@ def main() -> None:
     with sync_playwright() as p:
         b = p.chromium.launch()
         pg = b.new_page(viewport={"width": 794, "height": 1123})
-        pg.set_content(render(a.slug, inp, felder, datum))
+        pg.set_content(render(a.slug, inp, felder, datum, lead.get("modus", "analyse")))
         pg.wait_for_timeout(300)
         pg.pdf(path=str(OUT / f"{name}.pdf"), format="A4", print_background=True)
         pg.screenshot(path=str(OUT / f"{name}.png"), full_page=True)

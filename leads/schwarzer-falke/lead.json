@@ -1,0 +1,114 @@
+{
+  "slug": "schwarzer-falke",
+  "firma": "Schwarzer Falke",
+  "stand": "November 2026",
+  "modus": "kooperation",
+  "ci": {
+    "brand": "#111111",
+    "accent": "#f37021",
+    "accent_ink": "#f33921",
+    "on_accent": "#111111",
+    "bg": "#ffffff",
+    "font": "Afacad",
+    "font_weights": "400;600;700",
+    "verified": true
+  },
+  "hero": {
+    "kicker": "Stand November 2026",
+    "title": "Ihr stärkt HR. Wir die Organisation drumherum.",
+    "intro": "Ihr gebt HR-Funktionen Strategie, Aufstellung und Selbstbewusstsein. DEC arbeitet mit den Führungskräften und Teams, bei denen das im Alltag ankommen muss. Wir haben uns angesehen, was ihr nach außen zeigt - und drei Schnittstellen gefunden, an denen eine Zusammenarbeit beiden Seiten mehr möglich macht."
+  },
+  "muster": {
+    "title": "Was wir von außen sehen",
+    "sub": "Wofür ihr steht - und wo unsere Arbeit daran anschließt.",
+    "karten": [
+      {
+        "titel": "Was ihr macht",
+        "quelle": "schwarzerfalke.com",
+        "werte": [
+          "HR Strategie",
+          "HR Operating Model",
+          "HR Transformation & Change",
+          "HR Experience Design"
+        ]
+      },
+      {
+        "titel": "Wie ihr arbeitet",
+        "quelle": "schwarzerfalke.com",
+        "werte": [
+          "Effizienz folgt Freude",
+          "Wie ein Speedboot",
+          "Perspektivwechsel",
+          "Prototyping"
+        ]
+      },
+      {
+        "titel": "Für wen",
+        "quelle": "schwarzerfalke.com",
+        "werte": [
+          "Mutige HR Verantwortliche",
+          "Konzerne, KMU, öffentlicher Sektor",
+          "Deutschland, Österreich, Schweiz",
+          "Mehr strategischer Partner"
+        ]
+      }
+    ],
+    "lesart": "Ihr arbeitet konsequent für die HR-Funktion: Strategie, Aufstellung und Selbstverständnis, mit Designanspruch und klarer Sprache. Eure Formate beteiligen HR-Teams und interne Kund*innen. DEC arbeitet mit ähnlichen Mitteln - Workshops, Design Thinking, Klartext - aber mit einem anderen Gegenüber: Geschäftsführungen, Führungskräfte und Teams in der gesamten Organisation. Aus unserer Sicht ergibt das keine Konkurrenz, sondern Anschlussstellen."
+  },
+  "wir": {
+    "text": "DEC ist eine Beratung für Organisationsentwicklung aus Berlin. Wir begleiten Strategie-, Führungs- und Teamprozesse - mit Geschäftsführungen, Führungskräften und Teams in der gesamten Organisation, häufig im Auftrag der Personalentwicklung. Was für uns zählt, ist Wirkung im Alltag: Führung, die mitwächst, Teams, die ihre Zusammenarbeit selbst klären, und Entscheidungen, die tragen.",
+    "tags": [
+      "Organisationsentwicklung",
+      "Führung & Teams",
+      "Moderation großer Formate",
+      "Strategieprozesse"
+    ]
+  },
+  "handlungsfelder": [
+    {
+      "id": "fuehrungsalltag",
+      "titel": "HR-Strategie trifft Führungsalltag",
+      "heute": "Ihr gebt HR eine Strategie, ein Operating Model und ein Selbstverständnis als strategischer Partner. Eure Kund*innen beschreiben, dass das im täglichen Miteinander spürbar wird und ins Unternehmen ausstrahlt. Unsere Hypothese: Damit das trägt, müssen sich auch Führungskräfte und Teams außerhalb von HR bewegen - in ihrer Rolle gegenüber HR, in Führung und in der Zusammenarbeit. Genau mit ihnen arbeitet DEC.",
+      "beleg": "Leistungsbeschreibungen und Kund*innenstimmen auf schwarzerfalke.com",
+      "erster_schritt": "Fallgespräch an einem eurer abgeschlossenen Projekte: Was hätten Führungskräfte und Teams außerhalb von HR gebraucht, damit die neue Aufstellung schneller in ihrem Alltag ankommt?",
+      "ergebnis_6m": "Ein erstes gemeinsames Projekt ist gelaufen: Ihr verantwortet HR-Strategie und Operating Model, DEC begleitet Führungskräfte und Teams in der Umsetzung. Eure Kund*innen erleben ein abgestimmtes Vorgehen statt zweier Beratungen nebeneinander."
+    },
+    {
+      "id": "grosse-formate",
+      "titel": "Verstärkung für große Workshop-Formate",
+      "heute": "Ihr arbeitet als Boutique für Konzerne und große Mittelständler - mit Live- und Digital-Workshops, in denen ganze HR-Teams und interne Kund*innen beteiligt sind. Unsere Annahme: Solche Formate brauchen in Spitzenzeiten mehr Moderation, als eine Boutique dauerhaft vorhält. DEC hat Moderationskapazität in Berlin, München und Stuttgart und arbeitet regelmäßig in Co-Moderation mit anderen Beratungen.",
+      "beleg": "Selbstbeschreibung als Boutique und Kund*innenstimmen zu Live- und Digital-Workshops auf schwarzerfalke.com",
+      "erster_schritt": "Co-Moderation in einem eurer nächsten größeren Workshops: Ihr führt inhaltlich, DEC übernimmt Dramaturgie, Kleingruppen und Board - wo entlastet euch das am meisten?",
+      "ergebnis_6m": "Ihr könnt größere Formate und parallele Projekte annehmen, ohne das Team fest zu vergrößern. Die Rollen in der Co-Moderation sind eingespielt, und eure Kund*innen erleben euren Stil auch in großen Runden."
+    },
+    {
+      "id": "empfehlungen",
+      "titel": "Empfehlungen in beide Richtungen",
+      "heute": "Ihr sprecht Personalvorstände und HR-Leitungen an. DEC kommt meist über Geschäftsführungen, Bereichsleitungen und die Personalentwicklung in Organisationen. In unseren Strategie- und Teamprozessen kommen auch Fragen zur Aufstellung von HR auf den Tisch, die nicht unser Feld sind. Umgekehrt vermuten wir, dass in euren Projekten Themen aus Führung und Zusammenarbeit sichtbar werden, die über die HR-Funktion hinausgehen.",
+      "beleg": "Zielgruppen und Leistungen auf schwarzerfalke.com, Auftraggeber*innen von DEC",
+      "erster_schritt": "Kennenlernen mit zwei, drei anonymisierten Fällen von beiden Seiten: Bei welchen Anfragen wäre die jeweils andere Beratung die bessere Adresse gewesen?",
+      "ergebnis_6m": "Beide Seiten wissen, wofür die andere steht, und empfehlen gezielt weiter. Die ersten Empfehlungen sind ausgesprochen, und es ist geklärt, wie wir mit Anfragen umgehen, die beide Felder berühren."
+    }
+  ],
+  "cta": {
+    "title": "Lust auf einen Abgleich?",
+    "text": "30 Minuten, ohne Pitch-Deck: Wir schauen gemeinsam, welche Schnittstelle für euch Sinn ergibt - oder ob es eine ganz andere ist.",
+    "button": "Gespräch vereinbaren",
+    "url": "https://calendly.com/steffen-dehn/30min-zoom-call",
+    "mailto": "info@dehn-consulting.com",
+    "betreff": "Schwarzer Falke x DEC"
+  },
+  "hinweis": "Alle Inhalte sind aus öffentlich zugänglichen Daten abgeleitet (Website, Leistungsbeschreibungen, Kund*innenstimmen).",
+  "disclaimer": "Außenperspektive von DEC auf Basis öffentlicher Quellen (Stand November 2026). Keine Bewertung, sondern Hypothesen für ein Gespräch über mögliche Zusammenarbeit.",
+  "quellen": [
+    {
+      "titel": "schwarzerfalke.com - Startseite",
+      "url": "https://www.schwarzerfalke.com/"
+    },
+    {
+      "titel": "Schwarzer Falke - HR Transformation & Change",
+      "url": "https://www.schwarzerfalke.com/hr-transformation/"
+    }
+  ],
+  "token": "e8429d"
+}

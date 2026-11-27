@@ -27,7 +27,8 @@ def build(slug: str) -> Path:
     page = (
         TEMPLATE.read_text(encoding="utf-8")
         .replace("{{LEAD_JSON}}", payload)
-        .replace("{{TITLE}}", html.escape(f"{data['firma']} - Was wird sein"))
+        .replace("{{TITLE}}", html.escape(
+            f"{data['firma']} x DEC" if data.get("modus") == "kooperation" else f"{data['firma']} - Was wird sein"))
     )
 
     out = ROOT / "docs" / f"{slug}-{data['token']}" / "index.html"

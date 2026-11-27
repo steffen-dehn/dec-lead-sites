@@ -54,8 +54,11 @@ def validate(slug: str, check_urls: bool) -> list[str]:
     m = re.search(r"\b(zwei|drei|vier|fünf)\b\s+(Handlungs)?[Ff]elder", intro)
     if m and m.group(1) != zahl.get(len(hf)):
         err.append(f"Intro nennt '{m.group(1)}' Felder, es sind aber {len(hf)}")
+    koop = d.get("modus") == "kooperation"  # Schnittstellen-Seite: keine Graves-Analyse, also keine Farbrichtung
     for i, f in enumerate(hf, 1):
         for k in FIELD_KEYS:
+            if koop and k == "graves":
+                continue
             if not f.get(k):
                 err.append(f"Handlungsfeld {i}: '{k}' fehlt")
         if re.search(r"\b\d+\s*(halbe[rn]?\s+)?(Tag|Tage|Stunde|Stunden)\b|\bhalber Tag\b", f.get("erster_schritt", "")):

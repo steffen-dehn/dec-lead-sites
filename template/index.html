@@ -191,7 +191,7 @@
 
   <section id="felder">
     <h2 id="f-title">Handlungsfelder</h2>
-    <p class="sub">Klickt euch durch: Wo ihr heute steht - und was in sechs Monaten anders sein kann.</p>
+    <p class="sub" id="f-sub">Klickt euch durch: Wo ihr heute steht - und was in sechs Monaten anders sein kann.</p>
     <div class="fields" role="tablist" id="f-list"></div>
     <div class="detail" id="f-detail" role="tabpanel" aria-live="polite"></div>
   </section>
@@ -242,12 +242,23 @@
     if (L.ci.font) {
       const fontLink = document.createElement('link');
       fontLink.rel = 'stylesheet';
-      fontLink.href = `https://fonts.googleapis.com/css2?family=${encodeURIComponent(L.ci.font)}:wght@300;400;600&display=swap`;
+      fontLink.href = `https://fonts.googleapis.com/css2?family=${encodeURIComponent(L.ci.font)}:wght@${L.ci.font_weights || '300;400;600'}&display=swap`;
       document.head.appendChild(fontLink);
       r.setProperty('--font', `"${L.ci.font}", system-ui, sans-serif`);
     }
   }
-  document.title = `${L.firma} - Was wird sein`;
+  // Modus: Standard = Potenzial-Analyse (Lead als Kund*in). "kooperation" = Schnittstellen für Zusammenarbeit.
+  const KOOP = L.modus === 'kooperation';
+  const T = Object.assign(KOOP ? {
+    eyebrow: 'Schnittstellen-Analyse', seitentitel: `${L.firma} x DEC`,
+    felder: 'Schnittstellen', felder_sub: 'Klickt euch durch: Was wir sehen - und was gemeinsam daraus werden kann.',
+    heute: 'Was wir sehen', zukunft: 'Was gemeinsam geht', schritt: 'Erster Schritt', ergebnis: 'Nach 6 Monaten'
+  } : {
+    eyebrow: 'Potenzial-Analyse', seitentitel: `${L.firma} - Was wird sein`,
+    felder: 'Handlungsfelder', felder_sub: 'Klickt euch durch: Wo ihr heute steht - und was in sechs Monaten anders sein kann.',
+    heute: 'Was ist heute', zukunft: 'Was wird sein', schritt: 'Erster Schritt', ergebnis: 'Nach 6 Monaten'
+  }, L.labels || {});
+  document.title = T.seitentitel;
 
   // Absender-Block (für alle Leads gleich, per lead.json "wir" überschreibbar)
   const DEC_WIR = {
@@ -258,7 +269,7 @@
   };
 
   // Hero
-  $('eyebrow').innerHTML = `${esc(L.analyse_titel || 'Potenzial-Analyse')} <span>· ${esc(L.firma)}</span>`;
+  $('eyebrow').innerHTML = `${esc(L.analyse_titel || T.eyebrow)} <span>· ${esc(L.firma)}</span>`;
   $('kicker').textContent = L.hero.kicker;
   $('title').textContent = L.hero.title;
   $('intro').textContent = L.hero.intro;
@@ -280,7 +291,8 @@
     <div class="pcard"><h3>${esc(k.titel)}</h3><div class="src">${esc(k.quelle)}</div>
     <div class="chips">${k.werte.map(w => `<span class="chip">${esc(w)}</span>`).join('')}</div></div>`).join('');
   $('m-reading').textContent = M.lesart;
-  $('m-steps').innerHTML = M.treppe.map((t, i) => `
+  if (!M.treppe || !M.treppe.length) document.querySelector('#muster .move').hidden = true;
+  $('m-steps').innerHTML = (M.treppe || []).map((t, i) => `
     <div class="mstep${i === M.fokus ? ' fokus' : ''}">
       <div class="mhead"><span class="dot" style="background:${gv(t.farbe)}"></span>${esc(t.label)}</div>
       ${t.text ? `<p>${esc(t.text)}</p>` : ''}
@@ -298,7 +310,8 @@
   // Handlungsfelder
   const F = L.handlungsfelder;
   const ZAHL = ['Null', 'Ein', 'Zwei', 'Drei', 'Vier', 'Fünf', 'Sechs'];
-  $('f-title').textContent = `${ZAHL[F.length] || F.length} Handlungsfelder`;
+  $('f-title').textContent = `${ZAHL[F.length] || F.length} ${T.felder}`;
+  $('f-sub').textContent = T.felder_sub;
   let cur = 0;
   $('f-list').innerHTML = F.map((f, i) => `
     <button class="fbtn" role="tab" id="tab-${f.id}" aria-controls="f-detail" data-i="${i}">
@@ -312,12 +325,12 @@
     $('f-detail').innerHTML = `
       <div class="detail-inner">
         <div class="dhead"><h3>${esc(f.titel)}</h3></div>
-        <div class="flow" style="background:linear-gradient(90deg, ${gv(f.graves.von)}, ${gv(f.graves.zu)})" title="Entwicklungsrichtung"></div>
+        <div class="flow" style="background:${f.graves ? `linear-gradient(90deg, ${gv(f.graves.von)}, ${gv(f.graves.zu)})` : 'linear-gradient(90deg, var(--accent), var(--dec))'}" title="Entwicklungsrichtung"></div>
         <div class="cols">
-          <div class="col"><div class="label">Was ist heute</div><p>${esc(f.heute)}</p><div class="evidence">Beobachtet: ${esc(f.beleg)}</div></div>
-          <div class="col future"><div class="label">Was wird sein</div>
-            <div class="step"><div class="label">Erster Schritt</div><p>${esc(f.erster_schritt)}</p></div>
-            <div class="step"><div class="label">Nach 6 Monaten</div><p>${esc(f.ergebnis_6m)}</p></div>
+          <div class="col"><div class="label">${esc(T.heute)}</div><p>${esc(f.heute)}</p><div class="evidence">Beobachtet: ${esc(f.beleg)}</div></div>
+          <div class="col future"><div class="label">${esc(T.zukunft)}</div>
+            <div class="step"><div class="label">${esc(T.schritt)}</div><p>${esc(f.erster_schritt)}</p></div>
+            <div class="step"><div class="label">${esc(T.ergebnis)}</div><p>${esc(f.ergebnis_6m)}</p></div>
           </div>
         </div>
         <div class="nav"><button data-d="-1">← zurück</button><button data-d="1">weiter →</button></div>
