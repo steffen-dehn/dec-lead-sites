@@ -1,0 +1,156 @@
+{
+  "slug": "dkb-code-factory",
+  "firma": "DKB Code Factory",
+  "stand": "Dezember 2026",
+  "analyse_titel": "Potenzial-Analyse",
+  "ci": {
+    "brand": "#031320",
+    "accent": "#148dea",
+    "accent_ink": "#006ac7",
+    "on_accent": "#ffffff",
+    "bg": "#f2f4f7",
+    "font": "Figtree",
+    "font_original": "DKB Euclid",
+    "verified": true
+  },
+  "hero": {
+    "kicker": "Stand Dezember 2026",
+    "title": "Zwei Standorte, eine Code Factory.",
+    "intro": "In Valencia ist euer zweiter Standort in kurzer Zeit auf mehr als 70 Kolleg*innen gewachsen, und an beiden Standorten sucht ihr Agile Coaches. Wir haben uns angesehen, was ihr nach außen zeigt - und drei Felder gefunden, in denen sich entscheidet, wie aus zwei Standorten eine gemeinsame Organisation wird."
+  },
+  "muster": {
+    "title": "Werte bei der DKB Code Factory",
+    "sub": "Was ihr nach außen versprecht - und welche Bewegung dahinter steckt.",
+    "karten": [
+      {
+        "titel": "Gegenüber Bewerber*innen",
+        "quelle": "dkbcodefactory.com/culture",
+        "werte": [
+          "Human needs at the top of the backlog.",
+          "Learn. Grow. Repeat.",
+          "We take responsibility",
+          "A place to stay together"
+        ]
+      },
+      {
+        "titel": "In euren Stellenanzeigen",
+        "quelle": "job-boards.greenhouse.io/dkbcodefactory",
+        "werte": [
+          "Agility not as a buzzword but as a mindset",
+          "work autonomously",
+          "take ownership",
+          "Coach the management"
+        ]
+      },
+      {
+        "titel": "Gegenüber der Fachöffentlichkeit",
+        "quelle": "it-finanzmagazin.de, Interview vom 30.07.2026",
+        "werte": [
+          "Zusammenarbeit auf Augenhöhe",
+          "Kompetenzzentrum",
+          "zusätzliche Kompetenz aufbauen"
+        ]
+      }
+    ],
+    "lesart": "Nach innen versprecht ihr einen Ort, an dem Menschen zuerst kommen, Teams Verantwortung übernehmen und gemeinsam lernen. Gleichzeitig wächst mit Valencia ein zweiter Standort, der gemeinsam mit einem Technologiepartner aufgebaut wurde und eigene Sprachen und Routinen mitbringt. Die Frage ist weniger, ob eure Werte tragen, sondern wie sie an zwei Orten gleich erlebbar werden.",
+    "treppe": [
+      {
+        "farbe": "PURPUR",
+        "label": "Zusammenhalt",
+        "text": "Ein Ort, an dem man bleibt und füreinander einsteht."
+      },
+      {
+        "farbe": "BLAU",
+        "label": "Verlässliche Abläufe",
+        "text": "Klare Verantwortung in einem regulierten Umfeld."
+      },
+      {
+        "farbe": "ORANGE",
+        "label": "Wachstum & Lieferfähigkeit",
+        "text": "Neue Teams, neue Produktfelder, zweiter Standort."
+      },
+      {
+        "farbe": "GELB",
+        "label": "Selbstständige Teams",
+        "text": "Teams entscheiden und lernen über Standorte hinweg."
+      }
+    ],
+    "fokus": 3,
+    "bewegung": "Eure Bewegung geht von starkem Zusammenhalt über verlässliche Abläufe und Wachstum hin zu Teams, die an zwei Standorten selbstständig entscheiden und voneinander lernen. Zusammenhalt und Tempo sind da. Der Hebel liegt darin, dass Führung und Teams in Berlin und Valencia dasselbe Bild von Verantwortung haben."
+  },
+  "handlungsfelder": [
+    {
+      "id": "standorte",
+      "titel": "Zwei Standorte, eine Kultur",
+      "graves": {
+        "von": "PURPUR",
+        "zu": "GELB"
+      },
+      "heute": "Auf eurer Website beschreibt ihr euch als 'A place to stay together'. Der Standort Valencia ist laut Interview innerhalb weniger Wochen auf 35 und inzwischen auf mehr als 70 Kolleg*innen gewachsen und wurde gemeinsam mit einem Technologiepartner aufgebaut. Für die Rolle Agile Coach sucht ihr in Berlin Deutsch und Englisch, in Valencia Englisch mit Spanisch als Plus. Unsere Hypothese: Zusammenhalt entsteht an zwei Orten nicht mehr von selbst.",
+      "beleg": "dkbcodefactory.com (Startseite, Jobs); Interview im IT Finanzmagazin vom 30.07.2026; Stellenanzeigen auf job-boards.greenhouse.io/dkbcodefactory",
+      "erster_schritt": "Werte Check-up mit Kolleg*innen aus Berlin und Valencia: Woran erkennen wir an beiden Standorten, dass wir eine Code Factory sind?",
+      "ergebnis_6m": "Gemeinsame Verhaltensanker zu euren Werten, die an beiden Standorten im Onboarding und in Team-Routinen vorkommen. Neue Kolleg*innen in Valencia erleben dieselbe Haltung wie in Berlin."
+    },
+    {
+      "id": "agilitaet",
+      "titel": "Agilität als Führungsaufgabe",
+      "graves": {
+        "von": "ORANGE",
+        "zu": "GELB"
+      },
+      "heute": "In euren Anzeigen für Agile Coaches in Berlin und Valencia steht, dass Teams selbstständig arbeiten und Verantwortung übernehmen sollen - und dass die Rolle auch das Management coacht und Entscheidungen unterstützt. Das liest sich so, als läge der Hebel nicht nur in den Teams, sondern auch in der Führung. Solange diese Rollen offen sind, bleibt die Frage, wer diese Arbeit heute trägt.",
+      "beleg": "Stellenanzeigen 'Agile Coach' für Berlin und Valencia auf job-boards.greenhouse.io/dkbcodefactory (abgerufen am 07.12.2026)",
+      "erster_schritt": "Führungs-Nugget mit Engineering Manager*innen und Product Leads: Welche Entscheidungen treffen Teams selbst - und was brauchen sie dafür von uns?",
+      "ergebnis_6m": "Ein gemeinsames Führungsverständnis, das an beiden Standorten gilt. Führungskräfte nutzen einfache Routinen, um Entscheidungen im Team zu lassen, und neue Agile Coaches finden einen klaren Auftrag vor."
+    },
+    {
+      "id": "entscheidungswege",
+      "titel": "Entscheidungswege zwischen den Standorten",
+      "graves": {
+        "von": "BLAU",
+        "zu": "GELB"
+      },
+      "heute": "Von 27 offenen Stellen auf eurem Job-Board sind 19 in Valencia ausgeschrieben. Unter den offenen Rollen finden sich Kreditkarten, Brokerage und Krypto als Produktfelder. Damit entstehen Teams, die eng mit Berlin und der Bank verzahnt sind. Wer was entscheidet und wie Abhängigkeiten geklärt werden, wird mit jedem neuen Team wichtiger.",
+      "beleg": "Job-Board job-boards.greenhouse.io/dkbcodefactory (Stand 07.12.2026)",
+      "erster_schritt": "Schnittstellen-Workshop mit Verantwortlichen aus Berlin und Valencia: Wo hängen unsere Teams voneinander ab, und wer entscheidet was?",
+      "ergebnis_6m": "Eine Übersicht der wichtigsten Abhängigkeiten zwischen den Standorten und klare Vereinbarungen dazu. Abstimmungen laufen direkter, und Teams an beiden Standorten liefern eigenständig."
+    }
+  ],
+  "cta": {
+    "title": "Lust, das gemeinsam zu sortieren?",
+    "text": "30 Minuten, ohne Pitch-Deck: Wir schauen gemeinsam, welches Feld bei euch gerade am meisten Hebel hat.",
+    "button": "Gespräch vereinbaren",
+    "url": "https://calendly.com/steffen-dehn/30min-zoom-call",
+    "mailto": "info@dehn-consulting.com",
+    "betreff": "DKB Code Factory x DEC"
+  },
+  "hinweis": "Alle Inhalte sind aus öffentlich zugänglichen Daten abgeleitet (Website, Presse, Stellenanzeigen).",
+  "disclaimer": "Außenperspektive von DEC auf Basis öffentlicher Quellen (Stand Dezember 2026). Keine Bewertung, sondern Hypothesen für ein Gespräch.",
+  "quellen": [
+    {
+      "titel": "DKB Code Factory - Culture",
+      "url": "https://www.dkbcodefactory.com/culture"
+    },
+    {
+      "titel": "DKB Code Factory - Jobs",
+      "url": "https://www.dkbcodefactory.com/jobs"
+    },
+    {
+      "titel": "IT Finanzmagazin: Interview zum Kompetenzzentrum Valencia (30.07.2026)",
+      "url": "https://www.it-finanzmagazin.de/dkb-modell-banken-bauen-eigene-it-via-tech-partner-auf-248264/"
+    },
+    {
+      "titel": "Stellenanzeige Agile Coach, Valencia",
+      "url": "https://job-boards.greenhouse.io/dkbcodefactory/jobs/8201075003"
+    },
+    {
+      "titel": "Stellenanzeige Agile Coach, Berlin",
+      "url": "https://job-boards.greenhouse.io/dkbcodefactory/jobs/7515515003"
+    },
+    {
+      "titel": "Job-Board der DKB Code Factory",
+      "url": "https://job-boards.greenhouse.io/dkbcodefactory"
+    }
+  ],
+  "token": "2aa1c4"
+}
