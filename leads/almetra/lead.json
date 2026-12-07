@@ -1,0 +1,150 @@
+{
+  "slug": "almetra",
+  "firma": "Almetra",
+  "stand": "Dezember 2026",
+  "analyse_titel": "Potenzial-Analyse",
+  "ci": {
+    "brand": "#1c1c1c",
+    "accent": "#ff590d",
+    "accent_ink": "#c44100",
+    "on_accent": "#1c1c1c",
+    "bg": "#f7f6f5",
+    "font": "Inter",
+    "font_original": "Inter Display",
+    "verified": true
+  },
+  "hero": {
+    "kicker": "Stand Dezember 2026",
+    "title": "Neuer Name, neue Märkte, größeres Team.",
+    "intro": "Im Juni habt ihr eure Series A über 16,3 Millionen Euro bekannt gegeben, aus Deltia wurde Almetra, und mit dem Kapital wollt ihr in die USA expandieren und die Plattform ausbauen. Wir haben uns angesehen, was ihr nach außen zeigt - und drei Felder gefunden, in denen sich entscheidet, wie euer Team diesen Schritt gemeinsam geht."
+  },
+  "muster": {
+    "title": "Werte bei Almetra",
+    "sub": "Was ihr nach außen versprecht - und welche Bewegung dahinter steckt.",
+    "karten": [
+      {
+        "titel": "Eure Prinzipien",
+        "quelle": "almetra.ai/about",
+        "werte": [
+          "Ground truth over assumptions.",
+          "Privacy as a founding constraint.",
+          "Intelligence not observation."
+        ]
+      },
+      {
+        "titel": "Gegenüber Kund*innen",
+        "quelle": "almetra.ai",
+        "werte": [
+          "Not from replacing people.",
+          "From finally knowing where to focus.",
+          "Processes tracked, not people"
+        ]
+      },
+      {
+        "titel": "Gegenüber Bewerber*innen",
+        "quelle": "almetra.ai/careers",
+        "werte": [
+          "We are a senior team",
+          "Berlin-based, international, direct.",
+          "Curiosity about it is required"
+        ]
+      }
+    ],
+    "lesart": "Eure Prinzipien beschreiben vor allem, wie ihr mit Daten und mit den Menschen in der Fertigung umgeht: belegbar, datenschutzfest, an Verbesserung orientiert. Über eure eigene Zusammenarbeit sagt ihr nach außen wenig - außer, dass ihr ein erfahrenes, direktes Team seid. Mit neuem Namen, neuem Kapital und mehreren Standorten wird genau das wichtiger: wie ein Team von gut 40 Menschen entscheidet, priorisiert und neue Kolleg*innen aufnimmt.",
+    "treppe": [
+      {
+        "farbe": "BLAU",
+        "label": "Belegbare Fakten",
+        "text": "Aussagen stützen sich auf Daten aus echten Einsätzen."
+      },
+      {
+        "farbe": "ORANGE",
+        "label": "Wachstum & neue Märkte",
+        "text": "Series A, USA, breitere Plattform."
+      },
+      {
+        "farbe": "GRUEN",
+        "label": "Gemeinsames Selbstverständnis",
+        "text": "Was Almetra als Team ausmacht."
+      },
+      {
+        "farbe": "GELB",
+        "label": "Lernende Organisation",
+        "text": "Standorte und Fachrichtungen lernen voneinander."
+      }
+    ],
+    "fokus": 2,
+    "bewegung": "Eure Bewegung geht von belegbaren Fakten über Wachstum in neue Märkte hin zu einem gemeinsamen Selbstverständnis und einer Organisation, die über Standorte hinweg lernt. Substanz und Wachstum sind da. Der Hebel liegt darin, dass der neue Name auch nach innen ein gemeinsames Bild bekommt."
+  },
+  "handlungsfelder": [
+    {
+      "id": "selbstverstaendnis",
+      "titel": "Vom Namen zum Selbstverständnis",
+      "graves": {
+        "von": "ORANGE",
+        "zu": "GRUEN"
+      },
+      "heute": "Aus Deltia ist Almetra geworden. In eurer Meldung zur Series A beschreibt ihr die Finanzierung als strategischen Wendepunkt: Almetra habe sich zu einer umfassenden Intelligenzebene für den Shopfloor entwickelt. Eure drei Prinzipien auf der Website beziehen sich auf Produkt und Kund*innen. Unsere Hypothese: Was der neue Name für die Zusammenarbeit im Team bedeutet, ist noch offen.",
+      "beleg": "almetra.ai/about; Meldung zur Series A auf almetra.ai vom 25.06.2026",
+      "erster_schritt": "Werte Check-up mit dem gesamten Team: Welche Haltung hat uns als Deltia stark gemacht - und was soll bei Almetra dazukommen?",
+      "ergebnis_6m": "Ein gemeinsames Selbstverständnis, das neben dem Produkt auch die Zusammenarbeit beschreibt. Neue Kolleg*innen verstehen schnell, wofür Almetra steht."
+    },
+    {
+      "id": "fokus",
+      "titel": "Fokus bei mehreren Wachstumsfeldern",
+      "graves": {
+        "von": "ORANGE",
+        "zu": "BLAU"
+      },
+      "heute": "Mit der Series A wollt ihr laut eigener Meldung die Expansion in die USA beschleunigen, die Plattform ausbauen und euch in Richtung Robotik weiterentwickeln. Für ein Team von rund 40 Menschen sind das mehrere große Vorhaben zur gleichen Zeit. Je mehr parallel läuft, desto wichtiger wird, wer priorisiert und woran Teams ihre Entscheidungen ausrichten.",
+      "beleg": "Meldung zur Series A auf almetra.ai und Bericht von Tech.eu, beide vom 25.06.2026",
+      "erster_schritt": "Zielbild-Workshop mit Gründungsteam und Leads: Was hat im kommenden Jahr Vorrang - und was stellen wir bewusst zurück?",
+      "ergebnis_6m": "Ein gemeinsames Zielbild mit klarer Reihenfolge. Teams an allen Standorten arbeiten auf dieselben Prioritäten hin."
+    },
+    {
+      "id": "organisation",
+      "titel": "Vom Senior-Team zur Organisation",
+      "graves": {
+        "von": "PURPUR",
+        "zu": "BLAU"
+      },
+      "heute": "Auf eurer Karriereseite beschreibt ihr euch als erfahrenes, internationales und direktes Team. Eure Über-uns-Seite nennt Berlin, München und die USA als Standorte. Was in einem kleinen Senior-Team über direkte Absprachen läuft, braucht mit mehr Menschen und Orten vereinbarte Rollen und Entscheidungswege.",
+      "beleg": "almetra.ai/careers und almetra.ai/about (abgerufen am 07.12.2026)",
+      "erster_schritt": "Führungs-Nugget mit Gründungsteam und Leads: Welche Entscheidungen treffen wir weiter gemeinsam, welche gehen in die Teams?",
+      "ergebnis_6m": "Klare Rollen und Entscheidungsrechte, die zum direkten Stil des Teams passen. Das Gründungsteam gewinnt Zeit für Kund*innen, Investor*innen und den US-Markt."
+    }
+  ],
+  "cta": {
+    "title": "Lust, das gemeinsam zu sortieren?",
+    "text": "30 Minuten, ohne Pitch-Deck: Wir schauen gemeinsam, welches Feld bei euch gerade am meisten Hebel hat.",
+    "button": "Gespräch vereinbaren",
+    "url": "https://calendly.com/steffen-dehn/30min-zoom-call",
+    "mailto": "info@dehn-consulting.com",
+    "betreff": "Almetra x DEC"
+  },
+  "hinweis": "Alle Inhalte sind aus öffentlich zugänglichen Daten abgeleitet (Website, Presse, Stellenanzeigen).",
+  "disclaimer": "Außenperspektive von DEC auf Basis öffentlicher Quellen (Stand Dezember 2026). Keine Bewertung, sondern Hypothesen für ein Gespräch.",
+  "quellen": [
+    {
+      "titel": "Almetra: Meldung zur Series A (25.06.2026)",
+      "url": "https://www.almetra.ai/blog/series-a-announcement-19m"
+    },
+    {
+      "titel": "Tech.eu: Almetra secures €16.3M Series A (25.06.2026)",
+      "url": "https://tech.eu/2026/06/25/almetra-secures-eur163m-series-a-to-drive-smarter-manufacturing/"
+    },
+    {
+      "titel": "almetra.ai - About",
+      "url": "https://www.almetra.ai/about"
+    },
+    {
+      "titel": "almetra.ai - Careers",
+      "url": "https://www.almetra.ai/careers"
+    },
+    {
+      "titel": "almetra.ai - Startseite",
+      "url": "https://www.almetra.ai/"
+    }
+  ],
+  "token": "6687fb"
+}
