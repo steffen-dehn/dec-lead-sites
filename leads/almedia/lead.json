@@ -1,0 +1,152 @@
+{
+  "slug": "almedia",
+  "firma": "Almedia",
+  "stand": "Dezember 2026",
+  "analyse_titel": "Potenzial-Analyse",
+  "ci": {
+    "brand": "#0c2a4b",
+    "accent": "#0021f3",
+    "on_accent": "#ffffff",
+    "bg": "#f0efe9",
+    "font": "DM Sans",
+    "font_original": "Daimito Expanded",
+    "verified": true
+  },
+  "hero": {
+    "kicker": "Stand Dezember 2026",
+    "title": "Eine Milliarde Umsatz - mit 170 Menschen.",
+    "intro": "Anfang Dezember habt ihr gemeldet, dass ihr 2026 mehr als eine Milliarde US-Dollar Umsatz erreicht habt - ohne externes Kapital und mit einem Team von gut 170 Menschen in sieben Ländern. Wir haben uns angesehen, was ihr nach außen zeigt - und drei Felder gefunden, in denen sich entscheidet, wie eure Organisation mit diesem Tempo mitwächst."
+  },
+  "muster": {
+    "title": "Werte bei Almedia",
+    "sub": "Was ihr nach außen versprecht - und welche Bewegung dahinter steckt.",
+    "karten": [
+      {
+        "titel": "Eure Core Values",
+        "quelle": "almedia.co/about",
+        "werte": [
+          "Move fast",
+          "Own Everything",
+          "Take Initiative",
+          "Focus on Impact",
+          "Raise the bar"
+        ]
+      },
+      {
+        "titel": "Gegenüber Bewerber*innen",
+        "quelle": "almedia.co/careers",
+        "werte": [
+          "Ambition is rewarded",
+          "High agency",
+          "Sharp thinking",
+          "The hardest, best work of your career"
+        ]
+      },
+      {
+        "titel": "Gegenüber der Presse",
+        "quelle": "almedia.co, Meldung vom 03.12.2026",
+        "werte": [
+          "$1 Billion in Revenue",
+          "revenue per employee",
+          "building the biggest rewards company"
+        ]
+      }
+    ],
+    "lesart": "Eure Werte beschreiben eine Organisation, in der Einzelne viel bewegen: schnell, eigenverantwortlich, mit hohem Anspruch. Das hat euch ohne externes Kapital sehr weit gebracht. Mit sieben Standorten und neuen Führungsrollen kommt eine zweite Aufgabe dazu: Verantwortung so zu verteilen, dass das Tempo bleibt, auch wenn nicht mehr alle im selben Raum sitzen.",
+    "treppe": [
+      {
+        "farbe": "ROT",
+        "label": "Machen & Entscheiden",
+        "text": "Einzelne übernehmen und bringen Dinge zu Ende."
+      },
+      {
+        "farbe": "ORANGE",
+        "label": "Leistung & Wachstum",
+        "text": "Hoher Anspruch, messbare Ergebnisse."
+      },
+      {
+        "farbe": "BLAU",
+        "label": "Tragfähige Führung",
+        "text": "Klare Rollen für die nächste Größe."
+      },
+      {
+        "farbe": "GELB",
+        "label": "Lernen über Standorte",
+        "text": "Sieben Länder arbeiten als ein System."
+      }
+    ],
+    "fokus": 2,
+    "bewegung": "Eure Bewegung geht vom entschlossenen Machen über Leistung und Wachstum hin zu einer Führung, die sieben Standorte trägt, und zu einem Team, das standortübergreifend lernt. Tempo und Anspruch sind da. Der Hebel liegt in einer Führungsebene, die Verantwortung verteilt, ohne zu bremsen."
+  },
+  "handlungsfelder": [
+    {
+      "id": "fuehrung",
+      "titel": "Führung für die nächste Größe",
+      "graves": {
+        "von": "ORANGE",
+        "zu": "BLAU"
+      },
+      "heute": "In der Anzeige für die Rolle VP of Engineering beschreibt ihr als Aufgabe, eine 'leadership bench' und die Engineering-Kultur aufzubauen. Das zeigt: Zwischen Gründungsteam und Teams entsteht gerade eine Führungsebene. Unsere Hypothese: Was 'Own Everything' für Führungskräfte bedeutet, wird jetzt zur gemeinsamen Frage.",
+      "beleg": "Stellenanzeige VP of Engineering auf builtin.com (abgerufen am 07.12.2026); almedia.co/about",
+      "erster_schritt": "Leadership-Klausur mit Gründungsteam und Führungskräften: Was erwarten wir von Führung bei Almedia - und was entscheiden Teams weiterhin selbst?",
+      "ergebnis_6m": "Ein gemeinsames Führungsverständnis, das zu euren Core Values passt. Neue Führungskräfte wissen, woran sie gemessen werden, und Teams behalten ihre Geschwindigkeit."
+    },
+    {
+      "id": "standorte",
+      "titel": "Sieben Standorte, ein Almedia",
+      "graves": {
+        "von": "BLAU",
+        "zu": "GELB"
+      },
+      "heute": "Ihr arbeitet laut Website in sieben Ländern, von Berlin über London und New York bis Seoul, Peking, Tokio und Jerewan. Im Juni kam London als Standort für euer Data-Team dazu. Auf eurer Über-uns-Seite und eurer Karriereseite stehen dabei unterschiedliche Wertebegriffe. Unsere Hypothese: Je verteilter das Team, desto wichtiger wird ein gemeinsames Bild davon, wie Werte und Entscheidungen über Standorte hinweg tragen.",
+      "beleg": "almedia.co/about und almedia.co/careers; Bericht zur Büroeröffnung in London auf pocketgamer.biz vom 26.06.2026",
+      "erster_schritt": "Werte Check-up mit Kolleg*innen aus mehreren Standorten: Woran erkennen wir in Berlin, London und Seoul dieselbe Haltung?",
+      "ergebnis_6m": "Ein Wertebild mit konkreten Verhaltensankern, das an allen Standorten im Onboarding genutzt wird. Die Zusammenarbeit zwischen den Standorten braucht weniger Abstimmungsschleifen."
+    },
+    {
+      "id": "anspruch",
+      "titel": "Hoher Anspruch, der trägt",
+      "graves": {
+        "von": "ORANGE",
+        "zu": "GRUEN"
+      },
+      "heute": "Auf eurer Karriereseite sprecht ihr von der härtesten und besten Arbeit der Karriere und davon, dass ihr 0,2 Prozent der Bewerber*innen einstellt. Den Umsatz pro Kopf nennt ihr dort als Kennzahl. Hoher Anspruch ist ein starkes Versprechen. Er braucht Formen, in denen Teams sich Rückmeldung geben und voneinander lernen.",
+      "beleg": "almedia.co/careers (abgerufen am 07.12.2026)",
+      "erster_schritt": "Learning Journey für Teamleads: Wie geben wir Rückmeldung, wie lernen wir aus Fehlern, und wie bleibt hohes Tempo auf Dauer tragfähig?",
+      "ergebnis_6m": "Feste Feedback- und Lernroutinen in den Teams. Neue Kolleg*innen kommen schneller an, und Führungskräfte haben einen gemeinsamen Rahmen für Entwicklungsgespräche."
+    }
+  ],
+  "cta": {
+    "title": "Lust, das gemeinsam zu sortieren?",
+    "text": "30 Minuten, ohne Pitch-Deck: Wir schauen gemeinsam, welches Feld bei euch gerade am meisten Hebel hat.",
+    "button": "Gespräch vereinbaren",
+    "url": "https://calendly.com/steffen-dehn/30min-zoom-call",
+    "mailto": "info@dehn-consulting.com",
+    "betreff": "Almedia x DEC"
+  },
+  "hinweis": "Alle Inhalte sind aus öffentlich zugänglichen Daten abgeleitet (Website, Presse, Stellenanzeigen).",
+  "disclaimer": "Außenperspektive von DEC auf Basis öffentlicher Quellen (Stand Dezember 2026). Keine Bewertung, sondern Hypothesen für ein Gespräch.",
+  "quellen": [
+    {
+      "titel": "Almedia: $1 Billion in Revenue for 2026 (03.12.2026)",
+      "url": "https://almedia.co/resource-hub/newsroom/almedia-passes-1-billion-revenue-2026"
+    },
+    {
+      "titel": "almedia.co - About",
+      "url": "https://almedia.co/about"
+    },
+    {
+      "titel": "almedia.co - Careers",
+      "url": "https://almedia.co/careers"
+    },
+    {
+      "titel": "PocketGamer.biz: Almedia eröffnet Büro in London (26.06.2026)",
+      "url": "https://www.pocketgamer.biz/almedia-opens-london-office-to-expand-data-and-machine-learning-team/"
+    },
+    {
+      "titel": "Stellenanzeige VP of Engineering",
+      "url": "https://builtin.com/job/vp-engineering/11190556"
+    }
+  ],
+  "token": "bf8609"
+}
