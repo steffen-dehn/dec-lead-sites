@@ -1,0 +1,127 @@
+{
+  "slug": "storck",
+  "firma": "Storck",
+  "stand": "Dezember 2026",
+  "modus": "kooperation",
+  "ci": {
+    "brand": "#1d242b",
+    "accent": "#e71709",
+    "accent_ink": "#b61107",
+    "on_accent": "#ffffff",
+    "bg": "#f6f5f3",
+    "font": "Arimo",
+    "font_weights": "400;600;700",
+    "font_original": "Arial (Systemschrift, durch Arimo ersetzt)",
+    "verified": true
+  },
+  "hero": {
+    "kicker": "Stand Dezember 2026",
+    "title": "Eure Personalarbeit wächst. Wir ziehen mit.",
+    "intro": "Ihr baut die Personal- und Organisationsentwicklung gerade weiter aus und sucht dafür Verstärkung, standortübergreifend und mit Blick auf Transformation, Kultur und Wissen. Bis neue Kolleg*innen an Bord sind, warten laufende Vorhaben selten. Wir haben uns angesehen, was ihr nach außen zeigt - und drei Schnittstellen gefunden, an denen eine Zusammenarbeit euch entlastet und eure interne Organisationsentwicklung stärkt."
+  },
+  "muster": {
+    "title": "Was wir von außen sehen",
+    "sub": "Wofür ihr steht - und wo eure Personalarbeit gerade in Bewegung ist.",
+    "karten": [
+      {
+        "titel": "Was ihr versprecht",
+        "quelle": "storck.com/karriere",
+        "werte": [
+          "Wir entwickeln Freude",
+          "Leistung, Leidenschaft, starkes Miteinander",
+          "Familiengeführt seit über 120 Jahren",
+          "Führung aus den eigenen Reihen"
+        ]
+      },
+      {
+        "titel": "Was eure Personalarbeit zeigt",
+        "quelle": "storck.com/nachhaltigkeit",
+        "werte": [
+          "People first",
+          "Lebenslanges Lernen",
+          "Wissen von Generation zu Generation",
+          "Im Schnitt über 10 Jahre dabei"
+        ]
+      },
+      {
+        "titel": "Was ihr gerade sucht",
+        "quelle": "Stellenanzeigen Dezember 2026",
+        "werte": [
+          "Standortübergreifende Organisationsentwicklung",
+          "Transformation und Kulturentwicklung",
+          "Beratung der HR Business Partner",
+          "Wissensmanagement"
+        ]
+      }
+    ],
+    "lesart": "Storck verbindet über 120 Jahre Familienunternehmen mit dem Anspruch, Leistung und Miteinander gleichzeitig hochzuhalten. Mehr als 8.000 Menschen arbeiten bei euch, die meisten an den Produktionsstandorten in Deutschland, viele seit über zehn Jahren. Gleichzeitig sucht ihr in HR an mehreren Stellen Verstärkung und schärft die Rolle der Organisationsentwicklung in der Gruppe. Aus unserer Sicht ist das eine Phase, in der externe Unterstützung nicht ersetzt, sondern Tempo hält."
+  },
+  "wir": {
+    "text": "Dehn Consulting // DEC ist eine Beratung für Organisationsentwicklung aus Berlin. Wir begleiten Strategie-, Kultur-, Führungs- und Teamprozesse - häufig im Auftrag der Personal- und Organisationsentwicklung und gemeinsam mit ihr. Seit 2018 haben wir mehr als 650 Workshops konzipiert und moderiert, unter anderem für Forschungseinrichtungen, Verwertungsgesellschaften und öffentliche Arbeitgeber. Was für uns zählt, ist Wirkung im Alltag, nicht der schöne Workshop.",
+    "tags": [
+      "Organisationsentwicklung",
+      "Kultur- und Strategieprozesse",
+      "Führung & Teams",
+      "Moderation großer Formate"
+    ]
+  },
+  "handlungsfelder": [
+    {
+      "id": "ueberbruecken",
+      "titel": "Vorhaben in Bewegung halten",
+      "heute": "Ihr sucht unbefristet eine*n Spezialist*in Organisationsentwicklung für Berlin oder Halle (Westf.). Die Aufgaben reichen von Transformationsprojekten über Strategie- und Kulturentwicklung bis zur Einführung neuer Strukturen und Prozesse. Unsere Annahme: Solche Stellen sind selten in wenigen Wochen besetzt und eingearbeitet, die Vorhaben dahinter laufen aber schon.",
+      "beleg": "Stellenanzeige \"Spezialist Organisationsentwicklung\" (LinkedIn, Dezember 2026)",
+      "erster_schritt": "Auftragsklärung zu einem laufenden Vorhaben: Welcher Prozess darf jetzt nicht liegen bleiben, und was braucht er, bis eure neue Kollegin oder euer neuer Kollege übernimmt?",
+      "ergebnis_6m": "Ein laufender Kultur- oder Strategieprozess ist ohne Stillstand vorangekommen. Die neue Person übernimmt ein Vorhaben mit klarer Dokumentation, statt bei null anzufangen."
+    },
+    {
+      "id": "hr-business-partner",
+      "titel": "Verstärkung für HR Business Partner",
+      "heute": "Eure Organisationsentwicklung soll die HR Business Partner in allen Fragen zu Veränderung und Change beraten, an mehreren Standorten in Deutschland. Eure HR-Bereiche arbeiten nach eigener Aussage als Sparringspartner für Teams und Führungskräfte. Unsere Hypothese: Gerade bei Veränderungen mit vielen Beteiligten braucht es neben Beratung auch Moderation von Formaten, die eine Person allein kaum stemmen kann.",
+      "beleg": "Stellenanzeige \"Spezialist Organisationsentwicklung\" (LinkedIn), storck.com/karriere, Arbeitsbereich Human Resources",
+      "erster_schritt": "Sparring-Runde mit HR Business Partner*innen an echten Fällen: Welche Veränderungsfragen kommen gerade aus den Bereichen, und welches Format würde bei der nächsten wirklich helfen?",
+      "ergebnis_6m": "Eure HR Business Partner*innen haben ein gemeinsames Repertoire für Veränderungsfragen. Große Formate laufen in Co-Moderation, und eure Organisationsentwicklung behält die Steuerung."
+    },
+    {
+      "id": "kultur-wissen",
+      "titel": "Tradition und Wandel verbinden",
+      "heute": "Ihr setzt auf langjährige Zugehörigkeit, besetzt Führungspositionen möglichst aus den eigenen Reihen und wollt Wissen von Generation zu Generation weitergeben. Gleichzeitig nennt ihr Transformation, Kulturentwicklung und Wissensmanagement als Zukunftsthemen eurer Organisationsentwicklung. Unsere Hypothese: Die Stärke einer gewachsenen Kultur liegt genau dort, wo Veränderung am meisten Übersetzung braucht.",
+      "beleg": "storck.com/karriere und storck.com/nachhaltigkeit (Mitarbeitende), Stellenanzeige \"Spezialist Organisationsentwicklung\"",
+      "erster_schritt": "Werte Check-up mit Führungskräften aus zwei Standorten: Was trägt uns heute, was braucht die nächste Phase, und wie geben wir Wissen weiter, ohne dass es an Personen hängt?",
+      "ergebnis_6m": "Führungskräfte haben ein gemeinsames Bild davon, welche Werte den Wandel tragen. Erste Formate zur Weitergabe von Wissen laufen an einem Standort und sind bereit für den nächsten."
+    }
+  ],
+  "cta": {
+    "title": "Lust auf einen Abgleich?",
+    "text": "30 Minuten, ohne Pitch-Deck: Wir schauen gemeinsam, welche Schnittstelle für euch gerade Sinn ergibt - oder ob es eine ganz andere ist.",
+    "button": "Gespräch vereinbaren",
+    "url": "https://calendly.com/steffen-dehn/30min-zoom-call",
+    "mailto": "info@dehn-consulting.com",
+    "betreff": "Storck x DEC"
+  },
+  "hinweis": "Alle Inhalte sind aus öffentlich zugänglichen Daten abgeleitet (Website, Stellenanzeigen, Karriereseiten).",
+  "disclaimer": "Außenperspektive von DEC auf Basis öffentlicher Quellen (Stand Dezember 2026). Keine Bewertung, sondern Hypothesen für ein Gespräch über mögliche Zusammenarbeit.",
+  "quellen": [
+    {
+      "titel": "Storck - Arbeiten bei Storck (deutsch)",
+      "url": "https://www.storck.com/de/karriere/arbeiten-bei-storck"
+    },
+    {
+      "titel": "Storck - Arbeiten bei Storck",
+      "url": "https://www.storck.com/en/career/working-for-storck"
+    },
+    {
+      "titel": "Storck - Verantwortung für Mitarbeitende",
+      "url": "https://www.storck.com/en/sustainability/employees"
+    },
+    {
+      "titel": "Storck - Arbeitsbereich Human Resources",
+      "url": "https://www.storck.com/en/career/working-for-storck/working-areas/human-resources"
+    },
+    {
+      "titel": "Stellenanzeige Spezialist Organisationsentwicklung (LinkedIn)",
+      "url": "https://www.linkedin.com/jobs/view/4491885173/"
+    }
+  ],
+  "token": "cca566"
+}
