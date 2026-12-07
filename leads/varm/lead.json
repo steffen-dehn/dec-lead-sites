@@ -1,0 +1,151 @@
+{
+  "slug": "varm",
+  "firma": "VARM",
+  "stand": "Dezember 2026",
+  "analyse_titel": "Potenzial-Analyse",
+  "ci": {
+    "brand": "#0d111d",
+    "accent": "#00ff61",
+    "accent_ink": "#0d111d",
+    "on_accent": "#0d111d",
+    "bg": "#f6f6fa",
+    "font": "Inter",
+    "verified": true
+  },
+  "hero": {
+    "kicker": "Stand Dezember 2026",
+    "title": "Handwerk und Plattform als ein Team.",
+    "intro": "Im Juni habt ihr eure Series A über 17,5 Millionen Euro bekannt gegeben. Der größte Teil fließt in euer Partnerprogramm mit Handwerksbetrieben, dazu kommen die Plattform und weiteres Wachstum. Wir haben uns angesehen, was ihr nach außen zeigt - und drei Felder gefunden, in denen sich entscheidet, wie aus Handwerk und Technologie eine gemeinsame Organisation wird."
+  },
+  "muster": {
+    "title": "Werte bei VARM",
+    "sub": "Was ihr nach außen versprecht - und welche Bewegung dahinter steckt.",
+    "karten": [
+      {
+        "titel": "Gegenüber Hausbesitzer*innen",
+        "quelle": "varm.earth/ueber-varm",
+        "werte": [
+          "Ehrlichkeit über alles",
+          "Alles aus einer Hand",
+          "Respekt vor deinem Zuhause",
+          "Handwerk, keine Massenware"
+        ]
+      },
+      {
+        "titel": "Gegenüber Bewerber*innen",
+        "quelle": "karriere.varm.earth/en/values",
+        "werte": [
+          "Obsess about customers",
+          "Win together",
+          "Trust data",
+          "Build trust"
+        ]
+      },
+      {
+        "titel": "Gegenüber Investor*innen",
+        "quelle": "varm.earth, Meldung vom 23.06.2026",
+        "werte": [
+          "AI platform",
+          "network of trade firms",
+          "scalable infrastructure"
+        ]
+      }
+    ],
+    "lesart": "Hausbesitzer*innen versprecht ihr Handwerk statt Massenware und einen festen Ansprechpartner. Bewerber*innen und Investor*innen lesen von einem Technologieunternehmen an der Schnittstelle von KI und Handwerk, das über ein Netzwerk von Partnerbetrieben wächst. Beides gehört zusammen - und genau an dieser Nahtstelle entscheidet sich, ob Qualität und Tempo gemeinsam wachsen.",
+    "treppe": [
+      {
+        "farbe": "PURPUR",
+        "label": "Handwerksstolz & Nähe",
+        "text": "Regionale Teams, persönliche Abläufe."
+      },
+      {
+        "farbe": "BLAU",
+        "label": "Verlässliche Standards",
+        "text": "Festpreis, ein Ansprechpartner, saubere Baustelle."
+      },
+      {
+        "farbe": "ORANGE",
+        "label": "Wachstum über Partner",
+        "text": "Plattform und Partnerbetriebe in mehr Regionen."
+      },
+      {
+        "farbe": "GELB",
+        "label": "Büro und Baustelle lernen",
+        "text": "Erfahrung von der Baustelle fließt in die Plattform."
+      }
+    ],
+    "fokus": 3,
+    "bewegung": "Eure Bewegung geht von Handwerksstolz und Nähe über verlässliche Standards und Wachstum mit Partnerbetrieben hin zu einer Organisation, in der Büro und Baustelle voneinander lernen. Qualität und Tempo sind da. Der Hebel liegt darin, beide Arbeitswelten enger zu verbinden."
+  },
+  "handlungsfelder": [
+    {
+      "id": "partnernetzwerk",
+      "titel": "Qualität im Partnernetzwerk halten",
+      "graves": {
+        "von": "PURPUR",
+        "zu": "BLAU"
+      },
+      "heute": "Auf eurer Website versprecht ihr Festpreis, einen Ansprechpartner und Handwerk statt Massenware. In euren Werten steht, dass ihr die gesamte Customer Journey selbst verantworten wollt. Laut Meldung zur Series A fließt der größte Teil des neuen Kapitals in das Partnerprogramm mit Handwerksbetrieben. Unsere Hypothese: Euer Qualitätsversprechen muss künftig auch dort tragen, wo andere Betriebe in eurem Namen arbeiten.",
+      "beleg": "varm.earth/ueber-varm; karriere.varm.earth/en/values; Meldung zur Series A vom 23.06.2026",
+      "erster_schritt": "Werte Check-up mit eigenen Montageteams und Partnerbetrieben: Was macht eine VARM-Baustelle aus - und woran erkennen Kund*innen das?",
+      "ergebnis_6m": "Wenige, klare Standards für Baustelle und Kundenkontakt, die eigene Teams und Partnerbetriebe gleich leben. Neue Partner starten mit einem erprobten Einstieg."
+    },
+    {
+      "id": "buero-baustelle",
+      "titel": "Büro und Baustelle verbinden",
+      "graves": {
+        "von": "PURPUR",
+        "zu": "GELB"
+      },
+      "heute": "Auf eurer Teamseite stehen sieben Bereiche von Sales über Tech bis Operations, dazu rund 30 Dämm-Expert*innen in der Montage. Eure Karriereseite beschreibt ein Technologieunternehmen, eure Kundenseite einen Handwerksbetrieb. Beide Welten brauchen einander: Die Plattform lernt nur, wenn Erfahrung von der Baustelle zurückfließt.",
+      "beleg": "karriere.varm.earth/en/team; karriere.varm.earth/en/why-varm; varm.earth/ueber-varm",
+      "erster_schritt": "Schnittstellen-Workshop mit Montage, Operations, Sales und Tech: Welche Informationen von der Baustelle fehlen im Büro - und umgekehrt?",
+      "ergebnis_6m": "Feste Routinen, in denen Montageteams und Büro voneinander lernen. Rückmeldungen von der Baustelle landen sichtbar in Planung und Plattform."
+    },
+    {
+      "id": "fuehrung",
+      "titel": "Führung zwischen Gründungsnähe und Struktur",
+      "graves": {
+        "von": "ORANGE",
+        "zu": "BLAU"
+      },
+      "heute": "Auf eurer Karriereseite heißt es, der Zugang zum Gründungsteam sei direkt und nichts sei in Stein gemeißelt. Zugleich zeigt eure Teamseite drei Säulen mit Directors und Team Leads. Mit mehr Städten und Partnerbetrieben wächst die Zahl der Entscheidungen, die nicht mehr alle über das Gründungsteam laufen können.",
+      "beleg": "karriere.varm.earth/en/why-varm und karriere.varm.earth/en/team (abgerufen am 07.12.2026)",
+      "erster_schritt": "Leadership-Klausur mit Gründungsteam und Directors: Was entscheidet künftig wer - und wie bleiben wir dabei schnell?",
+      "ergebnis_6m": "Klare Entscheidungsrechte für Directors und Team Leads. Das Gründungsteam gewinnt Zeit für Partnerprogramm und Wachstum, ohne dass Nähe verloren geht."
+    }
+  ],
+  "cta": {
+    "title": "Lust, das gemeinsam zu sortieren?",
+    "text": "30 Minuten, ohne Pitch-Deck: Wir schauen gemeinsam, welches Feld bei euch gerade am meisten Hebel hat.",
+    "button": "Gespräch vereinbaren",
+    "url": "https://calendly.com/steffen-dehn/30min-zoom-call",
+    "mailto": "info@dehn-consulting.com",
+    "betreff": "VARM x DEC"
+  },
+  "hinweis": "Alle Inhalte sind aus öffentlich zugänglichen Daten abgeleitet (Website, Presse, Stellenanzeigen).",
+  "disclaimer": "Außenperspektive von DEC auf Basis öffentlicher Quellen (Stand Dezember 2026). Keine Bewertung, sondern Hypothesen für ein Gespräch.",
+  "quellen": [
+    {
+      "titel": "VARM: Meldung zur Series A (23.06.2026)",
+      "url": "https://www.varm.earth/wissen/varm-closes-series-a"
+    },
+    {
+      "titel": "varm.earth - Über VARM",
+      "url": "https://www.varm.earth/ueber-varm"
+    },
+    {
+      "titel": "VARM Karriere - Values",
+      "url": "https://karriere.varm.earth/en/values"
+    },
+    {
+      "titel": "VARM Karriere - Why VARM",
+      "url": "https://karriere.varm.earth/en/why-varm"
+    },
+    {
+      "titel": "VARM Karriere - Team",
+      "url": "https://karriere.varm.earth/en/team"
+    }
+  ],
+  "token": "7d07ee"
+}
