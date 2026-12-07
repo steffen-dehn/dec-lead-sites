@@ -1,0 +1,146 @@
+{
+  "slug": "assistme",
+  "firma": "AssistMe",
+  "stand": "Dezember 2026",
+  "analyse_titel": "Potenzial-Analyse",
+  "ci": {
+    "brand": "#202a3b",
+    "accent": "#575fc7",
+    "on_accent": "#ffffff",
+    "bg": "#f7f7f7",
+    "font": "Inter",
+    "font_original": "Graphik",
+    "verified": true
+  },
+  "hero": {
+    "kicker": "Stand Dezember 2026",
+    "title": "Mehr Länder, mehr Märkte - ein Team.",
+    "intro": "Im August habt ihr 6,5 Millionen Euro eingesammelt, euer wiederkehrender Umsatz hat sich in einem halben Jahr mehr als versechsfacht, und alea ist in acht Ländern aktiv. Wir haben uns angesehen, was ihr nach außen zeigt - und drei Felder gefunden, in denen sich entscheidet, wie eure Organisation dieses Wachstum trägt."
+  },
+  "muster": {
+    "title": "Werte bei AssistMe",
+    "sub": "Was ihr nach außen versprecht - und welche Bewegung dahinter steckt.",
+    "karten": [
+      {
+        "titel": "Gegenüber Pflegeeinrichtungen",
+        "quelle": "assistme.io",
+        "werte": [
+          "Mehr Zeit für Zwischenmenschliches",
+          "In Würde altern",
+          "Bedürfnisorientierte Pflege",
+          "Pflegefachkräfte unterstützen"
+        ]
+      },
+      {
+        "titel": "Für die nächste Phase",
+        "quelle": "heuking.de, Meldung vom 20.08.2026",
+        "werte": [
+          "Ausbau der Vertriebsstrukturen in Europa",
+          "US-Markteintritt ab 2027",
+          "häusliche Pflege"
+        ]
+      },
+      {
+        "titel": "Im Porträt des Landes Berlin",
+        "quelle": "berlin.de/deeptech",
+        "werte": [
+          "sichtbar, was sonst verborgen bliebe",
+          "interdisziplinäre Aufstellung",
+          "Pflegekräfte entlasten"
+        ]
+      }
+    ],
+    "lesart": "Pflegeeinrichtungen versprecht ihr Entlastung und mehr Zeit für das Zwischenmenschliche. Gleichzeitig wachst ihr in mehrere Richtungen: Vertrieb in Europa, Vorbereitung auf die USA und häusliche Pflege. Ein Team aus Pflege, Technik, Daten, Qualitätsmanagement und Vertrieb muss dabei schneller entscheiden und zugleich sorgfältig bleiben. Das ist weniger eine Frage des Produkts als der Zusammenarbeit.",
+    "treppe": [
+      {
+        "farbe": "PURPUR",
+        "label": "Nähe zur Pflege",
+        "text": "Verständnis für den Alltag in den Einrichtungen."
+      },
+      {
+        "farbe": "BLAU",
+        "label": "Klare Rollen & Prioritäten",
+        "text": "Wer entscheidet was - und was kommt zuerst."
+      },
+      {
+        "farbe": "ORANGE",
+        "label": "Wachstum in neue Märkte",
+        "text": "Europa, USA und häusliche Pflege."
+      },
+      {
+        "farbe": "GELB",
+        "label": "Lernen über Länder hinweg",
+        "text": "Erfahrungen aus Einrichtungen fließen in die Plattform."
+      }
+    ],
+    "fokus": 1,
+    "bewegung": "Eure Bewegung geht von großer Nähe zur Pflege über klare Rollen und Wachstum in neue Märkte hin zu einem Team, das über Länder und Fachlogiken hinweg lernt. Nähe und Wachstum sind da. Der Hebel liegt in klaren Rollen und Prioritäten, die dieses Wachstum tragen."
+  },
+  "handlungsfelder": [
+    {
+      "id": "prioritaeten",
+      "titel": "Prioritäten bei mehreren Wachstumsrichtungen",
+      "graves": {
+        "von": "ORANGE",
+        "zu": "BLAU"
+      },
+      "heute": "Laut Meldung zur Finanzierungsrunde fließt das Kapital in den Vertrieb in Europa, die Vorbereitung des US-Markteintritts ab 2027 und die Weiterentwicklung der Plattform. Parallel öffnet ihr alea für die häusliche Pflege. Das sind mehrere große Vorhaben zur gleichen Zeit. Unsere Hypothese: Die Frage, was zuerst kommt und wer das entscheidet, stellt sich jetzt öfter.",
+      "beleg": "Pressemeldung zur Finanzierungsrunde vom 20.08.2026 (heuking.de)",
+      "erster_schritt": "Zielbild-Workshop mit Geschäftsführung und Bereichsleitungen: Was hat im kommenden Jahr Vorrang - und was lassen wir dafür bewusst liegen?",
+      "ergebnis_6m": "Ein gemeinsames Zielbild mit klarer Reihenfolge der Vorhaben. Teams wissen, woran sie Entscheidungen ausrichten, und neue Kolleg*innen finden schneller Orientierung."
+    },
+    {
+      "id": "rollen",
+      "titel": "Rollen für ein wachsendes Team",
+      "graves": {
+        "von": "PURPUR",
+        "zu": "BLAU"
+      },
+      "heute": "Auf eurer Teamseite stehen Leitungsrollen für Software, Customer Success und den Vertrieb in Österreich, dazu Customer Success für Polen und Großbritannien. Wenn ein Team in mehreren Ländern arbeitet, reichen kurze Wege allein oft nicht mehr aus. Es braucht Klarheit, wer wofür verantwortlich ist und wo Entscheidungen fallen.",
+      "beleg": "Teamseite auf assistme.io (abgerufen am 07.12.2026)",
+      "erster_schritt": "Führungs-Nugget mit dem Leitungskreis: Welche Entscheidungen bleiben bei der Geschäftsführung, welche gehen in die Bereiche?",
+      "ergebnis_6m": "Klare Rollen und Entscheidungsrechte für die Bereichsleitungen. Die Geschäftsführung gewinnt Zeit für Finanzierung, Partnerschaften und den Markteintritt in den USA."
+    },
+    {
+      "id": "tempo-sorgfalt",
+      "titel": "Tempo und Sorgfalt verbinden",
+      "graves": {
+        "von": "BLAU",
+        "zu": "GELB"
+      },
+      "heute": "Ihr arbeitet mit Pflege, Technik, Daten, Qualitätsmanagement und Vertrieb in einem Team. Im Porträt des Landes Berlin heißt es, diese interdisziplinäre Aufstellung sei zentral für die Weiterentwicklung der Plattform. Mit mehr Kund*innen und Ländern steigt der Druck, schnell zu liefern, während Qualität und Regulatorik Sorgfalt verlangen. An den Übergängen zwischen diesen Logiken entsteht Reibung - oder Lernen.",
+      "beleg": "Porträt auf berlin.de/deeptech; Teamseite auf assistme.io",
+      "erster_schritt": "Schnittstellen-Workshop mit Produkt, Qualitätsmanagement, Customer Success und Vertrieb: Wo verlieren wir heute Zeit an den Übergängen - und was vereinbaren wir stattdessen?",
+      "ergebnis_6m": "Feste Routinen an den wichtigsten Übergaben. Rückmeldungen aus den Einrichtungen fließen schneller in die Entwicklung, ohne dass die Qualität leidet."
+    }
+  ],
+  "cta": {
+    "title": "Lust, das gemeinsam zu sortieren?",
+    "text": "30 Minuten, ohne Pitch-Deck: Wir schauen gemeinsam, welches Feld bei euch gerade am meisten Hebel hat.",
+    "button": "Gespräch vereinbaren",
+    "url": "https://calendly.com/steffen-dehn/30min-zoom-call",
+    "mailto": "info@dehn-consulting.com",
+    "betreff": "AssistMe x DEC"
+  },
+  "hinweis": "Alle Inhalte sind aus öffentlich zugänglichen Daten abgeleitet (Website, Presse, Stellenanzeigen).",
+  "disclaimer": "Außenperspektive von DEC auf Basis öffentlicher Quellen (Stand Dezember 2026). Keine Bewertung, sondern Hypothesen für ein Gespräch.",
+  "quellen": [
+    {
+      "titel": "assistme.io - Startseite",
+      "url": "https://www.assistme.io/"
+    },
+    {
+      "titel": "assistme.io - Team",
+      "url": "https://www.assistme.io/en/our-team/"
+    },
+    {
+      "titel": "HEUKING: Finanzierungsrunde über 6,5 Mio. Euro (20.08.2026)",
+      "url": "https://www.heuking.de/de/news-events/aktuelle-meldungen/artikel/heuking-beraet-die-assistme-gmbh-bei-ihrer-finanzierungsrunde-in-hoehe-von-65-mio-euro.html"
+    },
+    {
+      "titel": "Deep Tech Berlin: Was wurde aus AssistMe",
+      "url": "https://www.berlin.de/deeptech/blog/artikel.1717060.php"
+    }
+  ],
+  "token": "9c40a5"
+}
