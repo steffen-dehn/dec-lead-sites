@@ -1,0 +1,193 @@
+{
+  "slug": "qwello",
+  "firma": "Qwello",
+  "stand": "Dezember 2026",
+  "analyse_titel": "Potenzial-Analyse",
+  "ci": {
+    "brand": "#2b4047",
+    "accent": "#ffdf22",
+    "accent_ink": "#2b4047",
+    "on_accent": "#2b4047",
+    "bg": "#f6fafb",
+    "font": "Lato",
+    "font_weights": "300;400;700",
+    "font_original": "Foco (Überschriften), Lato (Fließtext)",
+    "verified": true
+  },
+  "hero": {
+    "kicker": "Stand Dezember 2026",
+    "title": "Acht Märkte, neue Teams, ein Qwello.",
+    "intro": "Ende Oktober habt ihr eine Wachstumsfinanzierung von bis zu 55 Millionen Euro bekannt gegeben - für den Ausbau eures öffentlichen Ladenetzes in europäischen Städten und für gezielte Übernahmen. Kurz zuvor habt ihr über Qwello Benelux die Mehrheit am niederländischen Anbieter Groen-Eco übernommen. Wir haben uns angesehen, was ihr nach außen zeigt - und vier Felder gefunden, in denen sich entscheidet, wie aus acht Märkten und zugekauften Teams eine gemeinsame Organisation wird."
+  },
+  "muster": {
+    "title": "Werte bei Qwello",
+    "sub": "Was ihr nach außen versprecht - und welche Bewegung dahinter steckt.",
+    "karten": [
+      {
+        "titel": "Gegenüber Kommunen",
+        "quelle": "qwello.eu/de",
+        "werte": [
+          "Alles schlüsselfertig aus einer Hand",
+          "Haushaltsneutral durch privates Investitionskapital",
+          "Unübertroffene Benutzerfreundlichkeit",
+          "Hochverfügbarkeit durch modulares Wartungskonzept"
+        ]
+      },
+      {
+        "titel": "Gegenüber Bewerber*innen",
+        "quelle": "qwello.eu/en/careers",
+        "werte": [
+          "simplicity, user focus and engineering excellence",
+          "a culture of belonging",
+          "excellent teams, not individual superstars",
+          "direct and open communication"
+        ]
+      },
+      {
+        "titel": "Gegenüber Investor*innen",
+        "quelle": "qwello.eu/news, Meldung vom 26.10.2026",
+        "werte": [
+          "disciplined and selective M&A strategy",
+          "hands-on integration",
+          "in close partnership with municipalities"
+        ]
+      }
+    ],
+    "lesart": "Kommunen versprecht ihr eine verlässliche Lösung aus einer Hand. Bewerber*innen lesen von einem eng verbundenen Team, in dem Zugehörigkeit und direkte Kommunikation zählen. In eurer Finanzierungsmeldung beschreibt ihr eine Gruppe, die gezielt zukauft und zugekaufte Unternehmen selbst integriert. Die drei Bilder passen zusammen - und sie treffen sich dort, wo Ländergesellschaften, neue Teams und die Zentrale in München gemeinsam liefern.",
+    "treppe": [
+      {
+        "farbe": "PURPUR",
+        "label": "Eingeschworenes Team",
+        "text": "Als Münchner Start-up gestartet, eng verbunden."
+      },
+      {
+        "farbe": "BLAU",
+        "label": "Verlässlicher Betrieb",
+        "text": "Eichrechtskonform, hochverfügbar, aus einer Hand."
+      },
+      {
+        "farbe": "ORANGE",
+        "label": "Wachstum & Zukäufe",
+        "text": "Acht Märkte, neues Kapital, gezielte Übernahmen."
+      },
+      {
+        "farbe": "GELB",
+        "label": "Eine Gruppe, die verbindet",
+        "text": "Länder, neue Teams und Zentrale lernen voneinander."
+      }
+    ],
+    "fokus": 3,
+    "bewegung": "Eure Bewegung geht vom eingeschworenen Team über verlässlichen Betrieb und Wachstum durch Zukäufe hin zu einer Gruppe, in der Ländergesellschaften, neue Teams und Zentrale voneinander lernen. Technik und Tempo sind da. Der Hebel liegt darin, das Gemeinsame so klar zu machen, dass Eigenständigkeit vor Ort bleiben kann."
+  },
+  "handlungsfelder": [
+    {
+      "id": "integration",
+      "titel": "Zugekaufte Teams integrieren",
+      "graves": {
+        "von": "ORANGE",
+        "zu": "GRUEN"
+      },
+      "heute": "Laut eurer Meldung vom 2. Oktober bleibt Groen-Eco unter bisheriger Führung und mit dem bestehenden Team tätig und soll zugleich auf eure Hardware und Software zugreifen können. Bei Park&Charge lagen zwischen Übernahme und dem Auftritt als Qwello Netherlands knapp zwei Jahre, in denen beide Teams nach eurer Darstellung Prozesse und Technologie angeglichen haben. Das neue Kapital ist laut Meldung auch für weitere gezielte Übernahmen gedacht. Unsere Hypothese: Mit jedem Zukauf stellt sich neu die Frage, was gemeinsam wird und was vor Ort eigenständig bleibt.",
+      "beleg": "qwello.eu/news: Meldungen vom 02.10.2026 (Groen-Eco), 03.03.2026 (Qwello Netherlands) und 26.10.2026 (Finanzierung)",
+      "erster_schritt": "Zielbild-Workshop mit Führung und Schlüsselpersonen aus Gruppe und zugekauftem Unternehmen: Was wird gemeinsam, was bleibt eigenständig - und woran merken Team und Kund*innen das?",
+      "ergebnis_6m": "Ein gemeinsames Bild der Integration, das beide Seiten kennen: was sich wann ändert und was bleibt. Für die nächste Übernahme liegt ein erprobter Ablauf für die ersten Monate bereit."
+    },
+    {
+      "id": "laendermaerkte",
+      "titel": "Zusammenarbeit über acht Ländermärkte",
+      "graves": {
+        "von": "ORANGE",
+        "zu": "GELB"
+      },
+      "heute": "Ihr seid laut Meldung in acht europäischen Ländern aktiv und arbeitet nach eigener Darstellung über eigenständige Ländergesellschaften. In der Anzeige für die Leitung des Embedded-Teams steht als Aufgabe, Anforderungen aus den Länderorganisationen in geplante Entwicklungsarbeit zu übersetzen und wenn nötig begründet Nein zu sagen. Stellen in Amersfoort schreibt ihr auf Niederländisch aus, im deutschen Vertrieb verlangt ihr verhandlungssicheres Englisch für die Arbeit mit internationalen Kolleg*innen. Unsere Hypothese: Je mehr Märkte dazukommen, desto wichtiger wird ein gemeinsamer Weg, auf dem Anforderungen aus den Ländern bei den zentralen Teams ankommen und priorisiert werden.",
+      "beleg": "qwello.eu/news: Meldungen vom 26.10.2026 und 03.03.2026; Stellenanzeigen 'Engineering Manager Embedded', 'Junior Sales Manager*in' und 'Sales Manager' auf jobs.lever.co/qwello.eu (abgerufen am 14.12.2026)",
+      "erster_schritt": "Schnittstellen-Workshop mit Verantwortlichen aus Ländergesellschaften und zentralen Teams: Wie kommen Anforderungen aus den Märkten in die Planung - und wer priorisiert nach welchen Kriterien?",
+      "ergebnis_6m": "Ein klarer Weg von der Anforderung bis zur Entscheidung, der in allen Ländern gleich funktioniert. Ländergesellschaften wissen, womit sie wann rechnen können, und zentrale Teams planen mit weniger Abstimmung auf Zuruf."
+    },
+    {
+      "id": "fuehrung",
+      "titel": "Führung in einer wachsenden Gruppe",
+      "graves": {
+        "von": "PURPUR",
+        "zu": "BLAU"
+      },
+      "heute": "In euren Stellenanzeigen versprecht ihr flache Hierarchien und effiziente Entscheidungen ohne Bürokratie, auf der Karriereseite beschreibt ihr euch als 'tightly-knit company'. Zugleich zeigen eure Anzeigen eine Gruppe mit Länderorganisationen, einer Head-of-Sales-Rolle, an die der Vertrieb in Amersfoort berichtet, und Führungsaufgaben wie Quartalsplanung mit OKRs, Leistungsbeurteilungen und dem Aufbau von Tech Leads. Unsere Hypothese: Was flache Hierarchien im Alltag bedeuten, verstehen Teams in München, Amersfoort oder Rotterdam nicht von selbst gleich.",
+      "beleg": "qwello.eu/en/careers; Stellenanzeigen 'Engineering Manager Embedded', 'Junior Sales Manager*in' und 'Sales Manager' auf jobs.lever.co/qwello.eu (abgerufen am 14.12.2026)",
+      "erster_schritt": "Leadership-Klausur mit Geschäftsführung und Führungskräften aus den Ländern: Was heißt 'flache Hierarchien' bei acht Märkten - und was entscheiden Länder und Teams selbst?",
+      "ergebnis_6m": "Ein gemeinsames Führungsverständnis mit klaren Entscheidungsrechten für Gruppe, Länder und Teams. Neue Führungskräfte - auch aus zugekauften Unternehmen - wissen, was von ihnen erwartet wird, und Entscheidungen bleiben schnell."
+    },
+    {
+      "id": "technikwissen",
+      "titel": "Technikwissen auf mehr Schultern verteilen",
+      "graves": {
+        "von": "BLAU",
+        "zu": "GELB"
+      },
+      "heute": "Auf eurer deutschen Website nennt ihr die enge Verzahnung von Entwicklung, Betrieb und Kundenservice als Stärke: Erfahrungen aus dem Betrieb fließen direkt in Hardware und Software ein. In der Anzeige für die Leitung des Embedded-Teams stehen als Aufgaben, Tech Leads zu entwickeln und den 'bus factor' bei Zertifizierungs- und Hardwarewissen zu verringern. Als Plus nennt ihr Erfahrung damit, Bestandsflotte und neue Plattform parallel zu betreuen. Unsere Hypothese: Mit mehr als 19.500 Ladepunkten und einer neuen Gerätegeneration wird es wichtiger, dass dieses Wissen bei mehreren Menschen liegt und zwischen Technik, Betrieb und Ländern fließt.",
+      "beleg": "qwello.de/de/ueber-qwello; Stellenanzeige 'Engineering Manager Embedded' auf jobs.lever.co/qwello.eu (abgerufen am 14.12.2026); qwello.eu/de; qwello.eu/news, Meldung vom 26.10.2026",
+      "erster_schritt": "Learning Journey für Tech Leads und Verantwortliche aus Betrieb und Projektmanagement: Welches Wissen hängt heute an Einzelnen - und wie geben wir es so weiter, dass es in allen Märkten ankommt?",
+      "ergebnis_6m": "Kritisches Wissen zu Zertifizierung, Hardware und Betrieb liegt bei mehreren Personen. Feste Lernroutinen zwischen Entwicklung, Betrieb und Ländergesellschaften sorgen dafür, dass Erfahrungen aus dem Feld in allen Märkten ankommen."
+    }
+  ],
+  "cta": {
+    "title": "Lust, das gemeinsam zu sortieren?",
+    "text": "30 Minuten, ohne Pitch-Deck: Wir schauen gemeinsam, welches Feld bei euch gerade am meisten Hebel hat.",
+    "button": "Gespräch vereinbaren",
+    "url": "https://calendly.com/steffen-dehn/30min-zoom-call",
+    "mailto": "info@dehn-consulting.com",
+    "betreff": "Qwello x DEC"
+  },
+  "hinweis": "Alle Inhalte sind aus öffentlich zugänglichen Daten abgeleitet (Website, Presse, Stellenanzeigen).",
+  "disclaimer": "Außenperspektive von DEC auf Basis öffentlicher Quellen (Stand Dezember 2026). Keine Bewertung, sondern Hypothesen für ein Gespräch.",
+  "quellen": [
+    {
+      "titel": "Qwello: Meldung zur Wachstumsfinanzierung (26.10.2026)",
+      "url": "https://qwello.eu/news/qwello-secures-up-to-eur-55-million-in-growth-equity-from-abn-amro-sustainable-impact-fund-and-existing-investors/"
+    },
+    {
+      "titel": "Qwello: Meldung zur Mehrheitsbeteiligung an Groen-Eco (02.10.2026)",
+      "url": "https://qwello.eu/news/qwello-benelux-b-v-and-groen-eco-b-v-join-forces-to-grow-b2b-charging-in-the-netherlands/"
+    },
+    {
+      "titel": "Qwello: Park&Charge wird Qwello Netherlands (03.03.2026)",
+      "url": "https://qwello.eu/news/parkcharge-rebrands-to-qwello-netherlands-a-unified-vision-for-the-future-european-ev-charging-network/"
+    },
+    {
+      "titel": "electrive: Qwello sichert sich bis zu 55 Millionen Euro (27.10.2026)",
+      "url": "https://www.electrive.com/2026/10/27/qwello-secures-up-to-e55-million-in-growth-funding/"
+    },
+    {
+      "titel": "electrive: Qwello übernimmt Mehrheit an Groen-Eco (05.10.2026)",
+      "url": "https://www.electrive.com/2026/10/05/qwello-acquires-majority-stake-in-groen-eco-in-the-netherlands/"
+    },
+    {
+      "titel": "Munich Startup: Qwello übernimmt Mehrheit an Groen-Eco (07.10.2026)",
+      "url": "https://www.munich-startup.de/news/qwello-uebernimmt-mehrheit-an-groen-eco"
+    },
+    {
+      "titel": "qwello.eu - Startseite (deutsch)",
+      "url": "https://qwello.eu/de"
+    },
+    {
+      "titel": "qwello.eu - Careers",
+      "url": "https://qwello.eu/en/careers"
+    },
+    {
+      "titel": "qwello.de - Über Qwello",
+      "url": "https://qwello.de/de/ueber-qwello"
+    },
+    {
+      "titel": "Stellenanzeige Engineering Manager Embedded, München",
+      "url": "https://jobs.lever.co/qwello.eu/7c624bf8-66f4-47d0-8c03-468a2b6a2dba"
+    },
+    {
+      "titel": "Stellenanzeige Junior Sales Manager*in, München",
+      "url": "https://jobs.lever.co/qwello.eu/4886be1c-b21f-4cfa-a2b4-01048b10bfbf"
+    },
+    {
+      "titel": "Stellenanzeige Sales Manager, Amersfoort",
+      "url": "https://jobs.lever.co/qwello.eu/9634213c-020c-4b82-9e6d-c1615e01149a"
+    }
+  ],
+  "token": "d14343"
+}
