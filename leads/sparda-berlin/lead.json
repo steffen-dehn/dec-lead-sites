@@ -1,0 +1,217 @@
+{
+  "slug": "sparda-berlin",
+  "firma": "Sparda-Bank Berlin",
+  "stand": "Dezember 2026",
+  "analyse_titel": "Potenzial-Analyse",
+  "ci": {
+    "brand": "#005aaa",
+    "accent": "#f06400",
+    "accent_ink": "#b84d00",
+    "on_accent": "#1a1a1a",
+    "bg": "#f5f7f9",
+    "font": "Source Sans 3",
+    "font_original": "GenosGFG",
+    "verified": true
+  },
+  "hero": {
+    "kicker": "Stand Dezember 2026",
+    "title": "Neuer Aufbau, viele Standorte, eine Bank.",
+    "intro": "Im September hat das Handelsblatt beschrieben, wie ihr in eure Standorte im Osten investiert und zugleich eure Organisationskultur umbaut - 'inklusive radikal neuem Aufbau'. In euren Stellenanzeigen nennt ihr das Ziel selbst: eine vernetzte, kundenzentrierte und lernende Organisation. Wir haben uns angesehen, was ihr nach außen zeigt - und vier Felder gefunden, in denen sich entscheidet, wie dieser Umbau an allen Standorten im Alltag ankommt."
+  },
+  "muster": {
+    "title": "Werte bei der Sparda-Bank Berlin",
+    "sub": "Was ihr nach außen versprecht - und welche Bewegung dahinter steckt.",
+    "karten": [
+      {
+        "titel": "Gegenüber Mitgliedern und Kund*innen",
+        "quelle": "sparda-b.de/genossenschaft",
+        "werte": [
+          "Gemeinsam wirkt mehr",
+          "Gemeinschaft, die trägt",
+          "Regional verantwortlich",
+          "Unabhängig und fair beteiligt"
+        ]
+      },
+      {
+        "titel": "Eure sechs Unternehmenswerte",
+        "quelle": "sparda-b.de/ueber_uns",
+        "werte": [
+          "Nähe",
+          "Vernunft",
+          "Integrität",
+          "Professionalität",
+          "Dynamik",
+          "Lebenslust"
+        ]
+      },
+      {
+        "titel": "Gegenüber Bewerber*innen",
+        "quelle": "sparda-b.de/karriere",
+        "werte": [
+          "Selbstverantwortung statt Kontrolle",
+          "Kein Mikromanagement",
+          "Unerwartet menschlich",
+          "Banking ist kein Ort, sondern eine Haltung"
+        ]
+      },
+      {
+        "titel": "In euren Stellenanzeigen",
+        "quelle": "spardabe.pi-asp.de, Stellenportal",
+        "werte": [
+          "agiles Mindset",
+          "crossfunktional über Funktionsgrenzen hinweg",
+          "exzellenter Service",
+          "digitale Effizienz"
+        ]
+      }
+    ],
+    "lesart": "Mitgliedern versprecht ihr eine Gemeinschaft, die trägt, und regionale Verantwortung. Bewerber*innen gegenüber setzt ihr auf Selbstverantwortung statt Kontrolle. In euren Stellenanzeigen kommt eine dritte Sprache dazu: Cluster, Functions, crossfunktionale Teams und Service-Kennzahlen. Alle drei gehören zum selben Umbau - spannend wird, wie sie im Alltag von rund 850 Kolleg*innen an über 50 Standorten zusammenfinden.",
+    "treppe": [
+      {
+        "farbe": "PURPUR",
+        "label": "Heimat im Osten",
+        "text": "Eine Gemeinschaft mit über 400.000 Mitgliedern."
+      },
+      {
+        "farbe": "BLAU",
+        "label": "Verlässliche Genossenschaftsbank",
+        "text": "Klare Regeln, sichere Abläufe, Beratung vor Ort."
+      },
+      {
+        "farbe": "ORANGE",
+        "label": "Kundenzentrierte Steuerung",
+        "text": "Service über alle Kanäle, gemessen an Kennzahlen."
+      },
+      {
+        "farbe": "GELB",
+        "label": "Vernetzte, lernende Organisation",
+        "text": "Teams arbeiten über Bereiche und Standorte hinweg zusammen."
+      }
+    ],
+    "fokus": 3,
+    "bewegung": "Eure Bewegung geht von Heimat und Gemeinschaft im Osten über eine verlässliche Genossenschaftsbank und kundenzentrierte Steuerung hin zu einer vernetzten, lernenden Organisation. Identität und Verlässlichkeit sind da. Der Hebel liegt darin, dass Rollen, Führung und Zusammenarbeit im neuen Aufbau an allen Standorten gleich verstanden werden."
+  },
+  "handlungsfelder": [
+    {
+      "id": "rollen",
+      "titel": "Rollen im neuen Aufbau klären",
+      "graves": {
+        "von": "BLAU",
+        "zu": "GELB"
+      },
+      "heute": "In euren Stellenanzeigen beschreibt ihr eine Bank, die sich zu einer 'vernetzten, kundenzentrierten und lernenden Organisation' entwickelt. Dort tauchen Functions und Cluster auf; ein Cluster Owner berichtet direkt an den Vorstand und bündelt Serviceeinheiten über mehrere Kanäle. Euer Geschäftsbericht 2025 spricht von der Weiterentwicklung der Aufbau- und Steuerungsorganisation. Unsere Hypothese: Wo Cluster und Functions zusammenarbeiten, klärt sich nicht von selbst, wer was entscheidet.",
+      "beleg": "Stellenanzeigen 'Cluster Owner - Unterstützen & Informieren' und 'Head of People & Organisation' im Stellenportal (abgerufen am 14.12.2026); Geschäftsbericht 2025, Prognosebericht",
+      "erster_schritt": "Schnittstellen-Workshop mit Cluster Ownern, Verantwortlichen der Functions und Team Leads: Welche Entscheidungen liegen im Cluster, welche in der Function - und wo hängen wir voneinander ab?",
+      "ergebnis_6m": "Eine gemeinsame Übersicht der wichtigsten Rollen und Entscheidungsrechte im neuen Aufbau. Abstimmungen zwischen Clustern und Functions laufen direkter, und neue Kolleg*innen in Schlüsselrollen finden einen klaren Auftrag vor."
+    },
+    {
+      "id": "fuehrung",
+      "titel": "Führen ohne Zentrale",
+      "graves": {
+        "von": "PURPUR",
+        "zu": "GRUEN"
+      },
+      "heute": "Eure Zentrale habt ihr Ende 2022 aufgegeben; laut Karriereseite teilen sich seither alle Mitarbeiter*innen Arbeits- und Begegnungsflächen oder arbeiten mobil. In aktuellen Anzeigen sucht ihr Team Leads, die 35-köpfige Teams standortübergreifend remote und vor Ort fachlich führen - getrennt von der disziplinarischen Führung. Zugleich versprecht ihr: Menschen stärken, nicht kontrollieren. Unsere Hypothese: Führung muss Nähe und Verbindlichkeit hier ohne gemeinsamen Ort herstellen, und zwei Führungsrollen pro Team brauchen ein abgestimmtes Bild.",
+      "beleg": "sparda-b.de/karriere (Unsere Bewerbung bei dir, Berufserfahrene); Stellenanzeigen 'Team Lead Customer Relations & Growth' und 'Team Lead Kundenservice / Kundendialog' (abgerufen am 14.12.2026); eure Pressemitteilung vom 15.12.2023; Nordkurier vom 27.09.2022",
+      "erster_schritt": "Learning Journey mit Team Leads und disziplinarischen Führungskräften: Woran merken Kolleg*innen an verschiedenen Standorten, dass Führung da ist - ohne dass sie kontrolliert?",
+      "ergebnis_6m": "Ein gemeinsames Führungsverständnis für fachliche und disziplinarische Führung, das an allen Standorten gilt. Team Leads nutzen einfache Routinen für Nähe auf Distanz, und Teams wissen, mit welcher Frage sie zu wem gehen."
+    },
+    {
+      "id": "standorte",
+      "titel": "Regionale Nähe, gemeinsame Standards",
+      "graves": {
+        "von": "PURPUR",
+        "zu": "BLAU"
+      },
+      "heute": "Das Handelsblatt zählt 55 Standorte, acht davon in Berlin, und beschreibt, dass ihr in sie investiert. Im Geschäftsbericht 2025 nennt ihr eure Standorte Orte der Beratung und Knotenpunkte regionaler Vernetzung - mit einer Präsenz, die zum jeweiligen Kulturraum passt. Gleichzeitig soll ein Cluster ein vernetztes Servicemodell über alle Kanäle aufbauen und über Kennzahlen steuern. Unsere Hypothese: Je eigenständiger die Standorte auftreten, desto wichtiger wird ein gemeinsames Bild davon, was überall gleich sein soll.",
+      "beleg": "Handelsblatt vom 05.09.2026; Geschäftsbericht 2025, Prognosebericht; Stellenanzeige 'Cluster Owner - Unterstützen & Informieren' (abgerufen am 14.12.2026)",
+      "erster_schritt": "Zielbild-Workshop mit Standort-Teams und zentralen Serviceeinheiten: Was erleben Kund*innen an jedem Standort gleich - und was darf regional verschieden sein?",
+      "ergebnis_6m": "Ein Zielbild für das Serviceerlebnis, das Standort-Teams und zentrale Einheiten gemeinsam tragen. Wenige verbindliche Standards gelten überall, und Standorte nutzen ihren Spielraum für regionale Vernetzung bewusst."
+    },
+    {
+      "id": "werte",
+      "titel": "Werte im Umbau verankern",
+      "graves": {
+        "von": "GRUEN",
+        "zu": "GELB"
+      },
+      "heute": "Seit 2013 gelten bei euch sechs Werte: Nähe, Vernunft, Integrität, Professionalität, Dynamik und Lebenslust. Als Genossenschaft betont ihr, keine Renditejagd betreiben zu müssen. Im Umbau kommen neue Begriffe dazu - Kundenzentrierung, Lean-Prinzipien, Automatisierung - und der Manteltarifvertrag von 2026 löst sich nach eurer Meldung von alten Berufsbildern zugunsten von Kompetenzen. Unsere Hypothese: Die Werte von 2013 tragen den Umbau dann, wenn Teams sie in die neue Arbeitsweise übersetzen.",
+      "beleg": "sparda-b.de/ueber_uns und sparda-b.de/genossenschaft; Pressemitteilung zum Manteltarifvertrag vom 16.01.2026; Stellenanzeigen im Stellenportal (abgerufen am 14.12.2026)",
+      "erster_schritt": "Werte Check-up mit Kolleg*innen aus Standorten, Service und zentralen Functions: Was heißt Nähe, wenn wir über Cluster und Kennzahlen arbeiten - und woran merken es unsere Mitglieder?",
+      "ergebnis_6m": "Konkrete Verhaltensanker zu euren sechs Werten, die zur neuen Arbeitsweise passen. Sie tauchen in Onboarding, Führungskräfteentwicklung und Team-Routinen auf, und Mitglieder erleben dieselbe Haltung an jedem Kontaktpunkt."
+    }
+  ],
+  "cta": {
+    "title": "Lust, das gemeinsam zu sortieren?",
+    "text": "30 Minuten, ohne Pitch-Deck: Wir schauen gemeinsam, welches Feld bei euch gerade am meisten Hebel hat.",
+    "button": "Gespräch vereinbaren",
+    "url": "https://calendly.com/steffen-dehn/30min-zoom-call",
+    "mailto": "info@dehn-consulting.com",
+    "betreff": "Sparda-Bank Berlin x DEC"
+  },
+  "hinweis": "Alle Inhalte sind aus öffentlich zugänglichen Daten abgeleitet (Website, Geschäftsbericht, Presse, Stellenanzeigen).",
+  "disclaimer": "Außenperspektive von DEC auf Basis öffentlicher Quellen (Stand Dezember 2026). Keine Bewertung, sondern Hypothesen für ein Gespräch.",
+  "quellen": [
+    {
+      "titel": "Handelsblatt: Diese Bank investiert in Standorte im Osten (05.09.2026)",
+      "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/sparda-bank-berlin-diese-bank-investiert-in-standorte-im-osten/100248543.html"
+    },
+    {
+      "titel": "sparda-b.de - Startseite",
+      "url": "https://www.sparda-b.de/"
+    },
+    {
+      "titel": "sparda-b.de - Über uns (Werte, Daten und Fakten)",
+      "url": "https://www.sparda-b.de/ueber_uns.html"
+    },
+    {
+      "titel": "sparda-b.de - Genossenschaft",
+      "url": "https://www.sparda-b.de/genossenschaft.html"
+    },
+    {
+      "titel": "sparda-b.de - Karriere: Unsere Bewerbung bei dir",
+      "url": "https://www.sparda-b.de/karriere/unsere-bewerbung-bei-dir.html"
+    },
+    {
+      "titel": "sparda-b.de - Karriere: Berufserfahrene",
+      "url": "https://www.sparda-b.de/karriere/dein-einstieg-bei-uns/berufserfahrene.html"
+    },
+    {
+      "titel": "Stellenportal der Sparda-Bank Berlin",
+      "url": "https://spardabe.pi-asp.de/bewerber-web/?companyEid=50001&position_cats=extern#positions"
+    },
+    {
+      "titel": "Stellenanzeige Cluster Owner - Unterstützen & Informieren",
+      "url": "https://spardabe.pi-asp.de/bewerber-web/?company=50001-FIRMA-ID&tenant=&lang=D&canShare=true&Uid=#position,id=d070e63a-d4d3-4d6d-9a41-12946298fbdf"
+    },
+    {
+      "titel": "Stellenanzeige Head of People & Organisation",
+      "url": "https://spardabe.pi-asp.de/bewerber-web/?company=50001-FIRMA-ID&tenant=&lang=D&canShare=true&Uid=#position,id=e5ae9c13-0bfa-4791-9e10-d8b80531d6da"
+    },
+    {
+      "titel": "Stellenanzeige Team Lead Customer Relations & Growth",
+      "url": "https://spardabe.pi-asp.de/bewerber-web/?company=50001-FIRMA-ID&tenant=&lang=D&canShare=true&Uid=#position,id=0ed93c7d-edb6-46dc-8f33-a6a6a6a34fd0"
+    },
+    {
+      "titel": "Stellenanzeige Team Lead Kundenservice / Kundendialog",
+      "url": "https://spardabe.pi-asp.de/bewerber-web/?company=50001-FIRMA-ID&tenant=&lang=D&canShare=true&Uid=#position,id=a29e817d-b1fe-4482-addc-b075c1596c0a"
+    },
+    {
+      "titel": "Geschäftsbericht 2025 der Sparda-Bank Berlin (PDF)",
+      "url": "https://atruvia.scene7.com/is/content/atruvia/Gesch%C3%A4ftsbericht%202025_finalpdf"
+    },
+    {
+      "titel": "Pressemitteilung zum Manteltarifvertrag (16.01.2026)",
+      "url": "https://www.sparda-b.de/ueber_uns/presse/pressemitteilungen/manteltarifvertrag.html"
+    },
+    {
+      "titel": "Pressemitteilung zum Tarifabschluss mit 35-Stunden-Woche (15.12.2023)",
+      "url": "https://www.sparda-b.de/ueber_uns/presse/pressemitteilungen/pressearchiv/pm-tarif.html"
+    },
+    {
+      "titel": "Nordkurier: Sparda-Bank rettet ostdeutsche Filialen - durch Schließung der Zentrale (27.09.2022)",
+      "url": "https://www.nordkurier.de/regional/mecklenburg-vorpommern/sparda-bank-rettet-ostdeutsche-filialen-durch-schliessung-der-zentrale-1122987"
+    }
+  ],
+  "token": "a49593"
+}
