@@ -1,0 +1,186 @@
+{
+  "slug": "bew",
+  "firma": "BEW",
+  "stand": "Dezember 2026",
+  "analyse_titel": "Potenzial-Analyse",
+  "ci": {
+    "brand": "#36286d",
+    "accent": "#e73331",
+    "accent_ink": "#d82606",
+    "on_accent": "#ffffff",
+    "bg": "#ffffff",
+    "font": "Urbanist",
+    "font_original": "BEW (Hausschrift)",
+    "verified": true
+  },
+  "hero": {
+    "kicker": "Stand Dezember 2026",
+    "title": "Umbau im laufenden Betrieb - als ein Unternehmen.",
+    "intro": "Ende September habt ihr gemeldet, dass euer Aufsichtsrat den Vertrag eures Vorsitzenden der Geschäftsführung bis 2032 verlängert hat - 'Personelle Weichen für die nächste Phase der Transformation gestellt', schreibt ihr dazu. Auch die Finanzierung zentraler Projekte ist weitgehend gesichert, unter anderem mit einer Milliarde Euro von neun Banken und einem Förderkreditrahmen der Europäischen Investitionsbank über 500 Millionen Euro. Wir haben uns angesehen, was ihr nach außen zeigt - und vier Felder gefunden, in denen sich entscheidet, wie eure Organisation diese Phase trägt."
+  },
+  "muster": {
+    "title": "Werte bei der BEW",
+    "sub": "Was ihr nach außen zeigt - und welche Bewegung dahinter steckt.",
+    "karten": [
+      {
+        "titel": "Eure Unternehmenswerte",
+        "quelle": "Geschäftsbericht 2025, Lagebericht",
+        "werte": [
+          "lebendig",
+          "stabil",
+          "mutig",
+          "vernetzend",
+          "erfahren"
+        ]
+      },
+      {
+        "titel": "Gegenüber Bewerber*innen",
+        "quelle": "bew.berlin/karriere",
+        "werte": [
+          "Teil der Berliner Landesfamilie",
+          "voller Leidenschaft",
+          "Onboarding & Entwicklung",
+          "Vielfalt leben wir"
+        ]
+      },
+      {
+        "titel": "In euren Pressemeldungen",
+        "quelle": "bew.berlin, Meldungen vom 26.05. und 29.09.2026",
+        "werte": [
+          "Verlässlichkeit",
+          "Stabilität und Kontinuität",
+          "Transformation in guter Teamarbeit",
+          "eigenständiges Landesunternehmen"
+        ]
+      }
+    ],
+    "lesart": "Eure fünf Unternehmenswerte verbinden zwei Seiten: 'stabil' und 'erfahren' stehen für die verlässliche Versorgerin, 'lebendig', 'mutig' und 'vernetzend' für das Unternehmen im Umbau. In euren Meldungen dieses Jahres stehen Verlässlichkeit, Stabilität und Kontinuität im Vordergrund - naheliegend bei einer Aufgabe dieser Größe. Unsere Hypothese: In der nächsten Phase kommt es neben Technik und Finanzierung darauf an, wie Betrieb, Projekte und Verwaltung zusammenarbeiten, während viele neue Kolleg*innen dazukommen.",
+    "treppe": [
+      {
+        "farbe": "PURPUR",
+        "label": "Erfahrung & Zugehörigkeit",
+        "text": "Eigene Ausbildung seit 1926, Teil der Landesfamilie."
+      },
+      {
+        "farbe": "BLAU",
+        "label": "Verlässliche Versorgung",
+        "text": "Sicherer Betrieb und klare Verfahren, auch bei Frost."
+      },
+      {
+        "farbe": "ORANGE",
+        "label": "Umbau mit Tempo",
+        "text": "Mehr als 30 Bauprojekte, Kohleausstieg bis 2030."
+      },
+      {
+        "farbe": "GELB",
+        "label": "Vernetzt arbeiten",
+        "text": "Erzeugung, Netz, Projekte und Verwaltung greifen ineinander."
+      }
+    ],
+    "fokus": 3,
+    "bewegung": "Eure Bewegung geht von Erfahrung und Zugehörigkeit über verlässliche Versorgung und einen Umbau mit hohem Tempo hin zu einem Unternehmen, in dem Erzeugung, Netz, Projekte und Verwaltung vernetzt arbeiten. Erfahrung und Verlässlichkeit sind da. Der Hebel liegt darin, die Bereiche so zu verbinden, dass Betrieb und Umbau sich gegenseitig stützen."
+  },
+  "handlungsfelder": [
+    {
+      "id": "werte",
+      "titel": "Unternehmenswerte im Alltag verankern",
+      "graves": {
+        "von": "PURPUR",
+        "zu": "GRUEN"
+      },
+      "heute": "Seit Mai 2024 gehört ihr vollständig dem Land Berlin, 2025 war euer erstes vollständiges Jahr als eigenständiges Landesunternehmen. Im Geschäftsbericht 2025 nennt ihr fünf Unternehmenswerte und beschreibt ihre Verankerung als wichtigen Bestandteil eurer Unternehmenskultur. Im selben Jahr habt ihr 291 Kolleg*innen extern eingestellt, auch für Aufgaben, die zuvor der frühere Konzern erbracht hat. Unsere Hypothese: Was die fünf Werte im Arbeitsalltag bedeuten, klärt sich zwischen langjährigen und neuen Kolleg*innen gerade erst.",
+      "beleg": "bew.berlin/ueber-uns; Pressemeldung vom 26.05.2026; Geschäftsbericht 2025, Lagebericht (Ertragslage sowie Abschnitt 'Mitarbeiterinnen und Mitarbeiter')",
+      "erster_schritt": "Werte Check-up mit Kolleg*innen aus Erzeugung, Netz, Projekten und Verwaltung: Woran erkennen wir im Arbeitsalltag, dass wir stabil und mutig zugleich sind?",
+      "ergebnis_6m": "Zu jedem der fünf Werte gibt es wenige, konkrete Verhaltensanker, die in Onboarding, Entwicklungsgesprächen und Teamroutinen vorkommen. Neue und langjährige Kolleg*innen beschreiben die BEW mit denselben Worten."
+    },
+    {
+      "id": "projekte-betrieb",
+      "titel": "Projekte und Betrieb verzahnen",
+      "graves": {
+        "von": "BLAU",
+        "zu": "GELB"
+      },
+      "heute": "Ihr arbeitet nach eigenen Angaben an mehr als 30 Bauprojekten gleichzeitig, unter anderem an den Standorten Reuter, Charlottenburg und Klingenberg, und baut eure Standorte im laufenden Betrieb um. In eurer aktuellen Anzeige für die Rolle Oberbauleiter*in gehört es zu den Aufgaben, Koordinations-, Schnittstellen- und Methodikkonflikte zu lösen und sicherzustellen, dass Projektbaustellen und laufender Kraftwerksbetrieb parallel umgesetzt werden können. Unsere Hypothese: Die meisten Abstimmungsfragen entstehen zwischen Standortbetrieb, Projekten und zentraler Steuerung - und sie nehmen mit jedem weiteren Projekt zu.",
+      "beleg": "Pressemeldungen vom 26.05.2026 und 23.06.2026; Stellenanzeige Oberbauleiter*in auf jobs.smartrecruiters.com/bew (veröffentlicht am 03.12.2026, abgerufen am 14.12.2026)",
+      "erster_schritt": "Schnittstellen-Workshop mit Standortbetrieb, Projektleitungen und Bauorganisation eines Standorts: Wo warten wir aufeinander - und wer entscheidet, wenn Betrieb und Baustelle sich in die Quere kommen?",
+      "ergebnis_6m": "An einem Standort ist vereinbart, wer bei Zielkonflikten zwischen Betrieb und Baustelle entscheidet und wie Informationen fließen. Die Vereinbarungen sind so beschrieben, dass weitere Standorte sie übernehmen können."
+    },
+    {
+      "id": "fuehrung",
+      "titel": "Führung in der Transformation",
+      "graves": {
+        "von": "BLAU",
+        "zu": "ORANGE"
+      },
+      "heute": "Mit den Vertragsverlängerungen in der Geschäftsführung setzt euer Aufsichtsrat auf Kontinuität an der Spitze. Im Geschäftsbericht 2025 führt ihr den Anstieg der Mitarbeitendenzufriedenheit von 79 auf 84 Prozent auf die Wirkung von Kultur und Führungsinitiativen zurück, und auf eurer Karriereseite nennt ihr ein Talentprogramm für künftige Führungskräfte. Unsere Hypothese: Die Führungskräfte in Erzeugung, Netz und Projekten tragen die doppelte Aufgabe aus sicherem Betrieb und Umbau am unmittelbarsten - ein gemeinsamer Rahmen dafür würde sie entlasten.",
+      "beleg": "Pressemeldungen vom 23.06.2026 und 29.09.2026; Geschäftsbericht 2025, Lagebericht (Fokusbereich 'Menschen & Kultur'); bew.berlin/karriere",
+      "erster_schritt": "Learning Journey für Führungskräfte aus Erzeugung, Netz, Projekten und Verwaltung: Wie führen wir, wenn sicherer Betrieb und Umbau gleichzeitig Vorrang haben?",
+      "ergebnis_6m": "Führungskräfte aus verschiedenen Bereichen haben ein gemeinsames Verständnis davon, wie sie priorisieren, entscheiden und ihre Teams durch den Umbau führen. Sie beraten sich bereichsübergreifend an echten Fällen aus ihrem Alltag."
+    },
+    {
+      "id": "generationen",
+      "titel": "Generationenwechsel und Wissenstransfer gestalten",
+      "graves": {
+        "von": "PURPUR",
+        "zu": "GELB"
+      },
+      "heute": "In eurem Geschäftsbericht 2025 beschreibt ihr als Personalrisiko, dass in den kommenden Jahren eine Vielzahl an Mitarbeitenden altersbedingt das Unternehmen verlässt. Zugleich nennt ihr für 2025 insgesamt 387 Zugänge, und im September 2026 haben 56 Auszubildende und dual Studierende bei euch begonnen. 'Erfahren' ist einer eurer fünf Werte. Unsere Hypothese: Wie Erfahrungswissen aus Betrieb und Anlagen bei den neuen Kolleg*innen ankommt, wird zu einer eigenen Gestaltungsaufgabe.",
+      "beleg": "Geschäftsbericht 2025, Lagebericht (Abschnitte 'Personalrisiken' und 'Mitarbeiterinnen und Mitarbeiter'); Meldung zum Ausbildungsstart vom 01.09.2026",
+      "erster_schritt": "Zielbild-Workshop mit erfahrenen und neuen Kolleg*innen aus Betrieb und Projekten: Welches Wissen darf nicht verloren gehen - und wie geben wir es im Arbeitsalltag weiter?",
+      "ergebnis_6m": "Für erste Schlüsselbereiche ist beschrieben, welches Wissen kritisch ist und wer es an wen weitergibt. Erfahrene und neue Kolleg*innen arbeiten in festen Tandems zusammen."
+    }
+  ],
+  "cta": {
+    "title": "Lust, das gemeinsam zu sortieren?",
+    "text": "30 Minuten, ohne Pitch-Deck: Wir schauen gemeinsam, welches Feld bei euch gerade am meisten Hebel hat.",
+    "button": "Gespräch vereinbaren",
+    "url": "https://calendly.com/steffen-dehn/30min-zoom-call",
+    "mailto": "info@dehn-consulting.com",
+    "betreff": "BEW x DEC"
+  },
+  "hinweis": "Alle Inhalte sind aus öffentlich zugänglichen Daten abgeleitet (Website, Presse, Geschäftsbericht, Stellenanzeigen).",
+  "disclaimer": "Außenperspektive von DEC auf Basis öffentlicher Quellen (Stand Dezember 2026). Keine Bewertung, sondern Hypothesen für ein Gespräch.",
+  "quellen": [
+    {
+      "titel": "BEW: Aufsichtsrat verlängert Vertrag des Vorsitzenden der Geschäftsführung (29.09.2026, im Pressebereich)",
+      "url": "https://www.bew.berlin/aktuelles-und-presse/"
+    },
+    {
+      "titel": "BEW: Finanzielles Fundament gelegt (26.06.2026)",
+      "url": "https://www.bew.berlin/aktuelles-und-presse/2026/finanzielles-fundament-gelegt/"
+    },
+    {
+      "titel": "BEW und Europäische Investitionsbank: Förderkreditrahmen (28.10.2026)",
+      "url": "https://www.bew.berlin/aktuelles-und-presse/2026/bew-und-europaeische-investitionsbank-unterzeichnen-foerderkreditrahmen/"
+    },
+    {
+      "titel": "BEW: Aufsichtsrat gibt Investitionsrahmen für Klingenberg frei (23.06.2026)",
+      "url": "https://www.bew.berlin/aktuelles-und-presse/2026/bew-aufsichtsrat-gibt-investitionsrahmen-f%C3%BCr-klingenberg-frei/"
+    },
+    {
+      "titel": "BEW: Jahresabschluss und aktualisierter Dekarbonisierungsfahrplan (26.05.2026)",
+      "url": "https://www.bew.berlin/aktuelles-und-presse/2026/bew-legt-jahresabschluss-und-aktualisierten-dekarbonisierungsfahrplan-vor/"
+    },
+    {
+      "titel": "BEW: Bericht über das Geschäftsjahr 2025 (PDF)",
+      "url": "https://www.bew.berlin/binaries/content/assets/website/uber-uns/geschaftsbericht/bericht-uber-das-geschaftsjahr-2025.pdf"
+    },
+    {
+      "titel": "BEW: Ausbildungsstart 2026 (01.09.2026)",
+      "url": "https://www.bew.berlin/aktuelles-und-presse/2026/ausbildungsstart-2026-114-talente-starten-in-den-beruf/"
+    },
+    {
+      "titel": "bew.berlin - Über uns",
+      "url": "https://www.bew.berlin/ueber-uns/"
+    },
+    {
+      "titel": "bew.berlin - Karriere",
+      "url": "https://www.bew.berlin/karriere/"
+    },
+    {
+      "titel": "Stellenanzeige Oberbauleiter*in (03.12.2026)",
+      "url": "https://jobs.smartrecruiters.com/bew/744000165069265-oberbauleiter-in"
+    }
+  ],
+  "token": "27fc5c"
+}
