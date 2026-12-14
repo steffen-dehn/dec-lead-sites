@@ -1,0 +1,178 @@
+{
+  "slug": "lobbycontrol",
+  "firma": "LobbyControl",
+  "stand": "Dezember 2026",
+  "analyse_titel": "Potenzial-Analyse",
+  "ci": {
+    "brand": "#1a171b",
+    "accent": "#ff6600",
+    "accent_ink": "#b84a00",
+    "on_accent": "#1a171b",
+    "bg": "#ffffff",
+    "font": "IBM Plex Sans",
+    "font_original": "IBM Plex (variabel, selbst gehostet) / Yrsa",
+    "verified": true
+  },
+  "hero": {
+    "kicker": "Stand Dezember 2026",
+    "title": "Führung auf mehr Schultern - auch im Übergang.",
+    "intro": "Im Sommer 2026 habt ihr die Geschäftsführung für Finanzen, Fundraising und Organisation neu ausgeschrieben - die Rolle, in der laut Ausschreibung auch die operative Steuerung eurer Organisationsentwicklung liegt. In den Monaten davor habt ihr euch, so euer Jahresbericht, in einem partizipativen Prozess neu organisiert und einen Koordinierungskreis eingerichtet. Wir haben uns angesehen, was ihr nach außen zeigt - und vier Felder gefunden, in denen sich entscheidet, wie die neue Struktur im Alltag trägt."
+  },
+  "muster": {
+    "title": "Werte bei LobbyControl",
+    "sub": "Was ihr nach außen zeigt - und welche Bewegung dahinter steckt.",
+    "karten": [
+      {
+        "titel": "Gegenüber der Öffentlichkeit",
+        "quelle": "lobbycontrol.de/ueber-uns",
+        "werte": [
+          "Transparenz",
+          "demokratische Kontrolle",
+          "klare Schranken der Einflussnahme",
+          "aktive Zivilgesellschaft",
+          "Unabhängigkeit"
+        ]
+      },
+      {
+        "titel": "Gegenüber Bewerber*innen",
+        "quelle": "Ausschreibung Geschäftsführung, Sommer 2026",
+        "werte": [
+          "flache Hierarchien",
+          "wertschätzende Führungskultur",
+          "dynamische und lernende Nichtregierungsorganisation",
+          "viel Gestaltungsspielraum"
+        ]
+      },
+      {
+        "titel": "Gegenüber Unterstützer*innen",
+        "quelle": "Jahresbericht 2025/2026",
+        "werte": [
+          "Wirkkraft ausbauen",
+          "auf mehr Schultern verteilen",
+          "schneller und effizienter",
+          "kompetent und resilient"
+        ]
+      }
+    ],
+    "lesart": "Nach außen steht ihr für Transparenz, klare Regeln und Unabhängigkeit - und legt diese Maßstäbe mit Satzung, Finanzbericht und eigenen Spendengrenzen auch an euch selbst an. Bewerber*innen versprecht ihr flache Hierarchien und eine wertschätzende Führungskultur, Unterstützer*innen eine Organisation, die schneller und wirkungsvoller werden will. Mit dem Koordinierungskreis habt ihr dafür eine eigene Struktur geschaffen. Dass in dieselbe Zeit ein Wechsel in der Geschäftsführung fällt, macht die kommenden Monate zu einer Phase, in der sich diese Struktur einspielt.",
+    "treppe": [
+      {
+        "farbe": "PURPUR",
+        "label": "Gründungsgeist & Gemeinschaft",
+        "text": "Seit 2005 gewachsen, getragen von Fördermitgliedern und Spender*innen."
+      },
+      {
+        "farbe": "BLAU",
+        "label": "Klare Regeln & Unabhängigkeit",
+        "text": "Transparenz und Schranken - nach außen wie bei den eigenen Finanzen."
+      },
+      {
+        "farbe": "ORANGE",
+        "label": "Wirkung & Professionalität",
+        "text": "Schneller und wirkungsvoller werden, solide finanziert."
+      },
+      {
+        "farbe": "GRUEN",
+        "label": "Kollegiale Führung",
+        "text": "Führung und Koordination auf mehr Schultern."
+      }
+    ],
+    "fokus": 3,
+    "bewegung": "Eure Bewegung geht von Gründungsgeist und klaren Regeln über mehr Wirkung und Professionalität hin zu einer Organisation, die Führung kollegial auf mehr Schultern verteilt. Haltung, Finanzierung und Struktur sind da. Der Hebel liegt darin, die neue Struktur im Alltag zu verankern - gerade in einer Zeit, in der sich die Geschäftsführung neu zusammensetzt."
+  },
+  "handlungsfelder": [
+    {
+      "id": "geschaeftsfuehrung",
+      "titel": "Übergabe in der Geschäftsführung gestalten",
+      "graves": {
+        "von": "PURPUR",
+        "zu": "BLAU"
+      },
+      "heute": "Laut euren Jahresberichten hat 2025 eine neue politische Geschäftsführung begonnen, ihr habt die letzte Person aus eurem Gründungskreis verabschiedet, und die Mitgliederversammlung hat im September zwei neue Mitglieder in den ehrenamtlichen Vorstand gewählt. Im Sommer 2026 folgte die Ausschreibung der zweiten Rolle im zweiköpfigen Geschäftsführungsteam, das gemeinsam die Gesamtverantwortung für Entwicklung und Strategie trägt; auf eurer Teamseite ist die Rolle inzwischen aufgeführt. Unsere Hypothese: Wenn sich an der Spitze in kurzer Zeit so viel neu zusammensetzt, lohnt es sich, Absprachen ausdrücklich zu machen, die bisher von langer Zusammenarbeit getragen waren.",
+      "beleg": "Jahresbericht 2024/2025, S. 2 und 15; Jahresbericht 2025/2026, S. 4 und 14; Ausschreibung Geschäftsführung Finanzen, Fundraising und Organisation (Sommer 2026); lobbycontrol.de, Seite Team und Vorstand (abgerufen am 14.12.2026)",
+      "erster_schritt": "Leadership-Klausur mit Geschäftsführung und Vorstand: Was entscheiden wir gemeinsam, was jede Rolle für sich - und was geben wir bewusst an den Koordinierungskreis ab?",
+      "ergebnis_6m": "Eine geklärte Arbeitsteilung im Geschäftsführungsteam und mit dem Vorstand, die auch für das Team nachvollziehbar ist. Erfahrungswissen aus zwanzig Jahren ist festgehalten und hängt nicht an einzelnen Personen."
+    },
+    {
+      "id": "kollegiale-fuehrung",
+      "titel": "Kollegiale Führung im Alltag verankern",
+      "graves": {
+        "von": "BLAU",
+        "zu": "GRUEN"
+      },
+      "heute": "In eurem Jahresbericht 2025/2026 beschreibt ihr, dass ihr euch in einem partizipativen Prozess neu organisiert habt: Führung und Koordination sollen auf mehr Schultern liegen, im Koordinierungskreis planen nun alle Arbeitsbereiche gemeinsam, das Team der Geschäftsführung ist kleiner geworden. Der Finanzbericht 2025 nennt dazu Honorare für einen internen Organisationsentwicklungsprozess. Laut Ausschreibung liegt die operative Steuerung solcher Prozesse in der Rolle, die ihr im Sommer neu ausgeschrieben habt. Unsere Hypothese: Die Struktur steht - wie sie trägt, zeigt sich in den ersten Monaten im Alltag, und genau in dieser Phase wechselt die Rolle, die sie operativ begleitet.",
+      "beleg": "Jahresbericht 2025/2026, S. 15 (Neuorganisation, Koordinierungskreis) und S. 13 (Finanzbericht 2025); Ausschreibung Geschäftsführung Finanzen, Fundraising und Organisation (Sommer 2026)",
+      "erster_schritt": "Transformationsfähigkeit-Check mit Koordinierungskreis und Geschäftsführung: Was läuft in der neuen Struktur schon rund - und welche Entscheidungen landen noch dort, wo sie früher lagen?",
+      "ergebnis_6m": "Ein gemeinsames Bild, was der Koordinierungskreis entscheidet, was die Arbeitsbereiche selbst regeln und was bei der Geschäftsführung bleibt. Die neue Struktur ist einmal gemeinsam überprüft und dort nachgeschärft, wo der Alltag es zeigt."
+    },
+    {
+      "id": "standorte",
+      "titel": "Zusammenarbeit zwischen Köln und Berlin",
+      "graves": {
+        "von": "BLAU",
+        "zu": "GELB"
+      },
+      "heute": "Eure Teamseite zeigt zwei Büros mit unterschiedlichem Profil: Öffentlichkeitsarbeit und Stadtführungen sitzen in Berlin, Service und Verwaltung in Köln, Campaigning und Fundraising an beiden Standorten. Auch die Geschäftsführung verteilt sich auf Berlin und Köln. In eurem Jahresbericht schreibt ihr selbst, dass die Schnittstellen zwischen den Arbeitsbereichen besser versorgt werden müssen. Unsere Hypothese: Ein Teil dieser Schnittstellen verläuft zugleich zwischen den Standorten - dort, wo Kampagne, Fundraising und Mitgliederservice ineinandergreifen.",
+      "beleg": "lobbycontrol.de, Seite Team und Vorstand (abgerufen am 14.12.2026); Jahresbericht 2025/2026, S. 15; Ausschreibung Geschäftsführung Finanzen, Fundraising und Organisation (Sommer 2026)",
+      "erster_schritt": "Schnittstellen-Workshop mit Campaigning, Öffentlichkeitsarbeit, Fundraising und Service: An welchen Übergaben zwischen Kampagne und Organisation gewinnen oder verlieren wir heute Zeit - und was davon hängt am Standort?",
+      "ergebnis_6m": "Wenige feste Absprachen für die wichtigsten Übergaben zwischen Kampagne, Fundraising und Service. Köln und Berlin planen sichtbar gemeinsam, und der Koordinierungskreis wird von Abstimmungen im Einzelfall entlastet."
+    },
+    {
+      "id": "personalentwicklung",
+      "titel": "Personalentwicklung für ein wachsendes Team",
+      "graves": {
+        "von": "ORANGE",
+        "zu": "GRUEN"
+      },
+      "heute": "Auf eurer Website schreibt ihr, dass LobbyControl seit der Gründung 2005 kontinuierlich gewachsen ist. Der Finanzbericht 2025 nennt neue Stellen aus dem Jahr 2024 und kündigt an, auch 2026 weiter in Personalaufbau und Personalentwicklung zu investieren. In der Ausschreibung ist von einer wachsenden Organisation die Rede, das Personalmanagement gehört zur ausgeschriebenen Rolle. Unsere Hypothese: Wenn Führung auf mehr Schultern liegt, übernehmen mehr Kolleg*innen Koordinationsaufgaben - Personalentwicklung heißt dann auch, sie in dieser Rolle zu stärken.",
+      "beleg": "lobbycontrol.de/ueber-uns (abgerufen am 14.12.2026); Jahresbericht 2025/2026, S. 13 (Finanzbericht 2025); Ausschreibung Geschäftsführung Finanzen, Fundraising und Organisation (Sommer 2026)",
+      "erster_schritt": "Führungs-Nugget für alle, die im Koordinierungskreis oder in ihrem Arbeitsbereich koordinieren: Was heißt Führen ohne klassische Leitungsrolle bei uns - und welches Handwerkszeug brauchen wir dafür?",
+      "ergebnis_6m": "Ein gemeinsames Verständnis, was Koordinieren und Führen bei euch bedeutet, und wenige Routinen dafür - etwa für Feedback, Prioritäten und Einarbeitung. Neue Kolleg*innen finden schneller in die Struktur."
+    }
+  ],
+  "cta": {
+    "title": "Wollen wir darüber sprechen?",
+    "text": "30 Minuten, ohne Pitch-Deck: Ihr sagt uns, wo unsere Außensicht trifft und wo nicht - und wir schauen gemeinsam, welches Feld bei euch gerade am meisten bewegt.",
+    "button": "Gespräch vereinbaren",
+    "url": "https://calendly.com/steffen-dehn/30min-zoom-call",
+    "mailto": "info@dehn-consulting.com",
+    "betreff": "LobbyControl x DEC"
+  },
+  "hinweis": "Alle Inhalte sind aus öffentlich zugänglichen Daten abgeleitet (Website, Jahresberichte, Stellenausschreibung).",
+  "disclaimer": "Außenperspektive von DEC auf Basis öffentlicher Quellen (Stand Dezember 2026). Keine Bewertung, sondern Hypothesen für ein Gespräch.",
+  "quellen": [
+    {
+      "titel": "LobbyControl: Ausschreibung Geschäftsführung Finanzen, Fundraising und Organisation (Sommer 2026, PDF)",
+      "url": "https://epojobs.eu/images/job-pdfs/6a6c7c36031a9_2026-07_Ausschreibungstext_GF_FinOrg_final_epo.pdf"
+    },
+    {
+      "titel": "LobbyControl: Jahresbericht 2025/2026 mit Finanzbericht 2025 (PDF)",
+      "url": "https://www.lobbycontrol.de/wp-content/uploads/LC-Jahresbericht_25-26-2606122-WEB-2.pdf"
+    },
+    {
+      "titel": "LobbyControl: Jahresbericht 2024/2025 (PDF)",
+      "url": "https://www.lobbycontrol.de/wp-content/uploads/LobbyControl-Jahresbericht_2024-2025.pdf"
+    },
+    {
+      "titel": "lobbycontrol.de - Über uns",
+      "url": "https://www.lobbycontrol.de/ueber-uns/"
+    },
+    {
+      "titel": "lobbycontrol.de - Team und Vorstand",
+      "url": "https://www.lobbycontrol.de/ueber-uns/der-lobbycontrol-vorstand/"
+    },
+    {
+      "titel": "lobbycontrol.de - Finanzierung und Transparenz",
+      "url": "https://www.lobbycontrol.de/ueber-uns/unsere-finanzierung/"
+    },
+    {
+      "titel": "lobbycontrol.de - Jobs",
+      "url": "https://www.lobbycontrol.de/ueber-uns/jobs/"
+    },
+    {
+      "titel": "LobbyControl: Satzung (PDF)",
+      "url": "https://www.lobbycontrol.de/wp-content/uploads/Satzung-LobbyControl.pdf"
+    }
+  ],
+  "token": "082a79"
+}
